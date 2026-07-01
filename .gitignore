@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Harness-managed agent worktrees (not project source)
+.claude/worktrees/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
