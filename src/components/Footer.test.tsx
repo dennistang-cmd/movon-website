@@ -8,4 +8,12 @@ describe("Footer", () => {
     expect(screen.getByText(/Copyright © 2026/i)).toBeInTheDocument();
     expect(screen.getByText(/bukan laman rasmi/i)).toBeInTheDocument();
   });
+
+  it("links the Fultras credit to its real external URL", () => {
+    render(<Footer />);
+    expect(screen.getByRole("link", { name: "Fultras" })).toHaveAttribute(
+      "href",
+      "http://wasap.my/601120992441/websitemovon"
+    );
+  });
 });

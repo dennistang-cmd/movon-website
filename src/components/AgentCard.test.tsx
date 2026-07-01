@@ -16,4 +16,16 @@ describe("AgentCard", () => {
     const link = screen.getByRole("link", { name: /CHAT via WHATSAPP/i });
     expect(link).toHaveAttribute("href", expect.stringContaining("60176868123"));
   });
+
+  it("links Facebook and TikTok to their real external URLs", () => {
+    render(<AgentCard agent={agents.jeremy} />);
+    expect(screen.getByRole("link", { name: "Facebook" })).toHaveAttribute(
+      "href",
+      "https://www.facebook.com/share/17nsZsfEGb/"
+    );
+    expect(screen.getByRole("link", { name: "Tiktok" })).toHaveAttribute(
+      "href",
+      expect.stringContaining("tiktok.com/@changsinletrikmalaysia")
+    );
+  });
 });

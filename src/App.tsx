@@ -1,7 +1,6 @@
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
 import { FeatureChips } from "./components/FeatureChips";
-import { CollectionsGrid } from "./components/CollectionsGrid";
 import { PromoCarousel } from "./components/PromoCarousel";
 import { BookingSteps } from "./components/BookingSteps";
 import { ComparisonTable } from "./components/ComparisonTable";
@@ -22,7 +21,6 @@ export default function App() {
       <Header />
       <Hero />
       <FeatureChips />
-      <CollectionsGrid />
       <PromoCarousel />
       <BookingSteps />
       <ComparisonTable />
@@ -31,7 +29,7 @@ export default function App() {
       <ReferralBanner />
       <About />
       <Footer />
-      <MobileStickyBar agent={agent} />
+      <MobileStickyBar agent={agent} collection="space" />
       <SocialProofToast />
     </div>
   );

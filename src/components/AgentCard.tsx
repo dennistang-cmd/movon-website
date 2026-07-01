@@ -1,5 +1,6 @@
 import type { Agent } from "../agents";
 import { buildWhatsAppLink } from "../lib/whatsapp";
+import { SOCIAL_LINKS } from "../lib/externalLinks";
 
 export function AgentCard({ agent }: { agent: Agent }) {
   const chatLink = buildWhatsAppLink(
@@ -42,9 +43,13 @@ export function AgentCard({ agent }: { agent: Agent }) {
               <p className="text-sm text-gray-600">{agent.title}</p>
             </div>
             <div className="flex gap-3 text-sm text-movon-blue">
-              <a href="#">Facebook</a>
+              <a href={SOCIAL_LINKS.facebook} target="_blank" rel="noreferrer">
+                Facebook
+              </a>
               <span>|</span>
-              <a href="#">Tiktok</a>
+              <a href={SOCIAL_LINKS.tiktok} target="_blank" rel="noreferrer">
+                Tiktok
+              </a>
             </div>
           </div>
         </div>

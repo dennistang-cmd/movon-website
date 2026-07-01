@@ -1,7 +1,9 @@
 import type { Agent } from "../agents";
 import { buildWhatsAppLink } from "../lib/whatsapp";
+import { estoreUrlFor } from "../lib/externalLinks";
+import { AgentLink } from "./AgentLink";
 
-export function MobileStickyBar({ agent }: { agent: Agent }) {
+export function MobileStickyBar({ agent, collection }: { agent: Agent; collection: string }) {
   const helpLink = buildWhatsAppLink(
     agent.whatsapp,
     `Hi ${agent.name}, saya perlukan bantuan mengenai MOVON.`
@@ -18,18 +20,20 @@ export function MobileStickyBar({ agent }: { agent: Agent }) {
         Perlu Bantuan?
       </a>
       <a
-        href="#"
+        href={estoreUrlFor(collection)}
+        target="_blank"
+        rel="noreferrer"
         className="flex flex-col items-center justify-center bg-white py-2 text-center text-xs font-bold text-movon-blue"
       >
         <img src="/assets/estore-icon.png" alt="" className="h-6 w-6" />
         e-Store
       </a>
-      <a
-        href="#koleksi"
-        className="bg-blue-700 py-4 text-center text-sm font-bold text-white"
+      <AgentLink
+        to={`/${collection}`}
+        className="flex items-center justify-center bg-blue-700 py-4 text-center text-sm font-bold text-white"
       >
         Koleksi Movon
-      </a>
+      </AgentLink>
     </div>
   );
 }

@@ -1,10 +1,15 @@
 import { describe, it, expect } from "vitest";
 import { render, screen } from "@testing-library/react";
+import { MemoryRouter } from "react-router-dom";
 import App from "./App";
 
 describe("App", () => {
   it("renders every section in the captured order", () => {
-    render(<App />);
+    render(
+      <MemoryRouter initialEntries={["/space?agent=jeremy"]}>
+        <App />
+      </MemoryRouter>
+    );
     const headings = screen.getAllByRole("heading", { level: 1 }).concat(
       screen.getAllByRole("heading", { level: 2 })
     );
@@ -13,7 +18,6 @@ describe("App", () => {
     const order = [
       "Hidup Premium",
       "Kenapa Pilih",
-      "3 Koleksi MOVON",
       "Promosi Terkini",
       "Cara Tempahan Mudah",
       "berbanding Credit Term",
