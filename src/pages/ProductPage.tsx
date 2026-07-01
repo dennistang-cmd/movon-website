@@ -10,12 +10,12 @@ import { SpecsTable } from "../components/content/SpecsTable";
 import { AdditionalChargesTable } from "../components/content/AdditionalChargesTable";
 import { FAQAccordion } from "../components/content/FAQAccordion";
 import { NotFoundPage } from "./NotFoundPage";
-import { pagesBySlug, collectionOfProduct } from "../content";
+import { pagesBySlug, productSlugs, collectionOfProduct } from "../content";
 import { useAgent } from "../hooks/useAgent";
 
 export function ProductPage() {
   const { slug = "" } = useParams();
-  const content = pagesBySlug[slug];
+  const content = productSlugs.includes(slug) ? pagesBySlug[slug] : undefined;
   const agent = useAgent();
 
   if (!content) return <NotFoundPage />;

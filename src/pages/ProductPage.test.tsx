@@ -26,4 +26,15 @@ describe("ProductPage", () => {
     );
     expect(screen.getByText(/page not found/i)).toBeInTheDocument();
   });
+
+  it("renders not-found for a hub/expert slug, even though it exists in pagesBySlug", () => {
+    render(
+      <MemoryRouter initialEntries={["/expert?agent=jeremy"]}>
+        <Routes>
+          <Route path="/:slug" element={<ProductPage />} />
+        </Routes>
+      </MemoryRouter>
+    );
+    expect(screen.getByText(/page not found/i)).toBeInTheDocument();
+  });
 });
