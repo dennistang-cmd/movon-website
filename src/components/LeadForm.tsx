@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { cloneElement, useState } from "react";
 import {
   validateLeadForm,
   type LeadFormErrors,
@@ -165,16 +165,26 @@ function Field({
   label: string;
   required?: boolean;
   error?: string;
-  children: React.ReactElement<{ id: string }>;
+  children: React.ReactElement<
+    { id: string } & React.AriaAttributes
+  >;
 }) {
   const id = children.props.id;
+  const errorId = `${id}-error`;
   return (
     <div>
       <label htmlFor={id} className="mb-2 block text-sm font-medium text-white">
         {label} {required && <span className="text-red-400">*</span>}
       </label>
-      {children}
-      {error && <p className="mt-1 text-sm text-red-400">{error}</p>}
+      {cloneElement(children, {
+        "aria-invalid": error ? true : undefined,
+        "aria-describedby": error ? errorId : undefined,
+      })}
+      {error && (
+        <p id={errorId} role="alert" className="mt-1 text-sm text-red-400">
+          {error}
+        </p>
+      )}
     </div>
   );
 }
