@@ -13,8 +13,12 @@ export type LeadFormErrors = Partial<Record<keyof LeadFormValues, string>>;
 
 const MY_PHONE_REGEX = /^(?:60|0)1[0-46-9][0-9]{7,8}$/;
 
+function stripPhoneFormatting(raw: string): string {
+  return raw.replace(/[\s-]/g, "").replace(/^\+/, "");
+}
+
 export function normalizePhone(raw: string): string {
-  const digits = raw.replace(/[\s-]/g, "");
+  const digits = stripPhoneFormatting(raw);
   if (digits.startsWith("0")) {
     return `60${digits.slice(1)}`;
   }
@@ -22,7 +26,7 @@ export function normalizePhone(raw: string): string {
 }
 
 export function isMalaysianPhone(raw: string): boolean {
-  const digits = raw.replace(/[\s-]/g, "");
+  const digits = stripPhoneFormatting(raw);
   if (!/^\d+$/.test(digits)) return false;
   return MY_PHONE_REGEX.test(digits);
 }

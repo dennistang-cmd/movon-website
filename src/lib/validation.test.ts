@@ -23,6 +23,14 @@ describe("isMalaysianPhone", () => {
     expect(isMalaysianPhone("6512345678")).toBe(false);
   });
 
+  it("accepts a leading + international prefix", () => {
+    expect(isMalaysianPhone("+60123456789")).toBe(true);
+  });
+
+  it("rejects an empty string", () => {
+    expect(isMalaysianPhone("")).toBe(false);
+  });
+
   it("rejects non-numeric input", () => {
     expect(isMalaysianPhone("60abc45678")).toBe(false);
   });
