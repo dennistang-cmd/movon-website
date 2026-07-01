@@ -82,6 +82,7 @@ function BadgeChip({
 }) {
   return (
     <div
+      aria-hidden="true"
       className={`absolute z-10 flex items-center gap-2 rounded-xl bg-white px-3 py-2 shadow-lg ${className}`}
     >
       <span className="text-lg">{icon}</span>
