@@ -29,6 +29,7 @@ export default function App() {
       <ReferralBanner />
       <About />
       <Footer />
+      {/* TODO: replace with route-derived collection once App.tsx becomes a route table (see plan Task 11) */}
       <MobileStickyBar agent={agent} collection="space" />
       <SocialProofToast />
     </div>
