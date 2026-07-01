@@ -3,36 +3,47 @@ import { render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import App from "./App";
 
-describe("App", () => {
-  it("renders every section in the captured order", () => {
-    render(
-      <MemoryRouter initialEntries={["/space?agent=jeremy"]}>
-        <App />
-      </MemoryRouter>
-    );
-    const headings = screen.getAllByRole("heading", { level: 1 }).concat(
-      screen.getAllByRole("heading", { level: 2 })
-    );
-    const text = headings.map((h) => h.textContent).join(" | ");
+function renderAt(path: string) {
+  return render(
+    <MemoryRouter initialEntries={[path]}>
+      <App />
+    </MemoryRouter>
+  );
+}
 
-    const order = [
-      "Hidup Premium",
-      "Kenapa Pilih",
-      "Promosi Terkini",
-      "Cara Tempahan Mudah",
-      "berbanding Credit Term",
-      "Berminat Untuk MOVON",
-      "Penasihat Jualan Movon",
-      "Jana Pendapatan Bersama MOVON",
-      "About Movon",
-    ];
+describe("App routing", () => {
+  it("renders the Space hub at /space", () => {
+    renderAt("/space?agent=jeremy");
+    expect(screen.getByRole("heading", { name: /MOVON Space/i })).toBeInTheDocument();
+  });
 
-    let lastIndex = -1;
-    for (const label of order) {
-      const idx = text.indexOf(label);
-      expect(idx).toBeGreaterThan(-1);
-      expect(idx).toBeGreaterThan(lastIndex);
-      lastIndex = idx;
-    }
+  it("renders the Baby hub at /baby", () => {
+    renderAt("/baby?agent=jeremy");
+    expect(screen.getByRole("heading", { name: /Movon Baby/i })).toBeInTheDocument();
+  });
+
+  it("renders the Choice hub at /choice", () => {
+    renderAt("/choice?agent=jeremy");
+    expect(screen.getByRole("heading", { name: /Movon Choice/i })).toBeInTheDocument();
+  });
+
+  it("renders the Expert service page at /expert", () => {
+    renderAt("/expert?agent=jeremy");
+    expect(screen.getByRole("heading", { name: /MOVON Expert/i })).toBeInTheDocument();
+  });
+
+  it("renders a product detail page at its slug", () => {
+    renderAt("/snowmate10hp?agent=jeremy");
+    expect(screen.getByRole("heading", { name: "MOVON SnowMate 1.0HP (V Series)" })).toBeInTheDocument();
+  });
+
+  it("redirects / to /space", () => {
+    renderAt("/");
+    expect(screen.getByRole("heading", { name: /MOVON Space/i })).toBeInTheDocument();
+  });
+
+  it("shows NotFoundPage for an unknown route", () => {
+    renderAt("/this-page-does-not-exist");
+    expect(screen.getByText(/page not found/i)).toBeInTheDocument();
   });
 });
