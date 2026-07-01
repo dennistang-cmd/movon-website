@@ -8,7 +8,9 @@ export function PricingPlans({ plans }: { plans: PricingPlan[] }) {
       <div className="mx-auto max-w-5xl">
         <h2 className="text-center text-2xl font-extrabold text-movon-navy">Pakej & Pelan Harga</h2>
         <div
-          className={`mt-8 grid grid-cols-1 gap-6 ${plans.length >= 3 ? "sm:grid-cols-2 lg:grid-cols-4" : "sm:grid-cols-2"}`}
+          className={`mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 ${
+            plans.length >= 4 ? "lg:grid-cols-4" : plans.length === 3 ? "lg:grid-cols-3" : ""
+          }`}
         >
           {plans.map((plan) => (
             <div key={plan.name} className="flex flex-col rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">

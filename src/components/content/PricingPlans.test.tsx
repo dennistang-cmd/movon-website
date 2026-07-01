@@ -33,4 +33,25 @@ describe("PricingPlans", () => {
     const { container } = render(<PricingPlans plans={[]} />);
     expect(container).toBeEmptyDOMElement();
   });
+
+  it("uses a 3-column large-screen grid for exactly 3 plans (no empty trailing cell)", () => {
+    const threePlans = [PLANS[0], { ...PLANS[0], name: "Plan B" }, { ...PLANS[0], name: "Plan C" }];
+    const { container } = render(<PricingPlans plans={threePlans} />);
+    const grid = container.querySelector(".grid");
+    expect(grid).toHaveClass("lg:grid-cols-3");
+    expect(grid).not.toHaveClass("lg:grid-cols-4");
+  });
+
+  it("uses a 4-column large-screen grid for 4 or more plans", () => {
+    const fourPlans = [
+      PLANS[0],
+      { ...PLANS[0], name: "Plan B" },
+      { ...PLANS[0], name: "Plan C" },
+      { ...PLANS[0], name: "Plan D" },
+    ];
+    const { container } = render(<PricingPlans plans={fourPlans} />);
+    const grid = container.querySelector(".grid");
+    expect(grid).toHaveClass("lg:grid-cols-4");
+    expect(grid).not.toHaveClass("lg:grid-cols-3");
+  });
 });
