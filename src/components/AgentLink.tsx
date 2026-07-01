@@ -2,11 +2,10 @@ import { Link, useLocation } from "react-router-dom";
 import type { ComponentProps } from "react";
 import { defaultAgent } from "../agents";
 
-type LinkProps = ComponentProps<typeof Link>;
+type AgentLinkProps = Omit<ComponentProps<typeof Link>, "to"> & { to: string };
 
-export function AgentLink({ to, ...rest }: LinkProps) {
+export function AgentLink({ to, ...rest }: AgentLinkProps) {
   const location = useLocation();
   const search = location.search || `?agent=${defaultAgent.slug}`;
-  const target = typeof to === "string" ? `${to}${search}` : to;
-  return <Link to={target} {...rest} />;
+  return <Link to={`${to}${search}`} {...rest} />;
 }
