@@ -36,14 +36,59 @@ export function Hero() {
             <span>💳 Tanpa Deposit</span>
           </div>
         </div>
-        <div className="relative flex justify-center">
-          <img
-            src="/assets/hero.png"
-            alt="MOVON product collage"
-            className="w-full max-w-md rounded-2xl"
+        <div className="relative flex justify-center py-10">
+          <div className="relative w-full max-w-sm rounded-3xl bg-white p-8 shadow-xl">
+            <img
+              src="/assets/hero.png"
+              alt="MOVON product collage"
+              className="mx-auto w-40"
+            />
+            <div className="mt-6 flex items-center justify-between border-t border-gray-100 pt-4">
+              <span className="text-xs font-medium text-gray-500">BULANAN</span>
+              <span className="text-xl font-extrabold text-movon-blue">RM 85</span>
+            </div>
+          </div>
+
+          <BadgeChip
+            icon="👶"
+            label="Baby"
+            className="left-2 top-2 sm:-left-2 sm:top-4"
+          />
+          <BadgeChip
+            icon="🔍"
+            label="Choice"
+            className="right-2 top-16 sm:-right-4 sm:top-20"
+          />
+          <BadgeChip icon="🏠" label="Space" className="left-2 top-1/3 sm:-left-6" />
+          <BadgeChip
+            icon="⚙️"
+            label="Expert"
+            className="bottom-2 right-2 sm:-right-2 sm:bottom-8"
           />
         </div>
       </div>
     </section>
+  );
+}
+
+function BadgeChip({
+  icon,
+  label,
+  className,
+}: {
+  icon: string;
+  label: string;
+  className: string;
+}) {
+  return (
+    <div
+      className={`absolute z-10 flex items-center gap-2 rounded-xl bg-white px-3 py-2 shadow-lg ${className}`}
+    >
+      <span className="text-lg">{icon}</span>
+      <div className="text-left leading-tight">
+        <p className="text-[10px] font-semibold uppercase text-gray-400">MOVON</p>
+        <p className="text-sm font-bold text-movon-navy">{label}</p>
+      </div>
+    </div>
   );
 }
