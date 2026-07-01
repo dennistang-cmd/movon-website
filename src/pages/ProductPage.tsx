@@ -33,7 +33,12 @@ export function ProductPage() {
           <h1 className="mt-4 text-3xl font-extrabold text-movon-navy">{content.heroHeading}</h1>
           {content.heroImages.length > 0 && (
             <div className="mt-8 flex flex-wrap justify-center gap-4">
-              {content.heroImages.map((src) => (
+              {/* heroImages[0] is a generic site banner/logo graphic (the
+                  first image widget on every product page, before the title
+                  heading) rather than product photography — Header already
+                  shows the same logo, so it's dropped here whenever a real
+                  product image exists at index 1+. */}
+              {(content.heroImages.length > 1 ? content.heroImages.slice(1) : content.heroImages).map((src) => (
                 <img key={src} src={src} alt={content.heroHeading} className="max-h-80 w-auto object-contain" />
               ))}
             </div>

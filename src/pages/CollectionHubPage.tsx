@@ -48,8 +48,11 @@ export function CollectionHubPage() {
           <h1 className="text-3xl font-extrabold text-movon-navy">{hubDisplayName(content.title)}</h1>
           {content.heroImages.length > 0 && (
             <img
-              src={content.heroImages[0]}
-              alt={content.heroHeading}
+              // heroImages[0] is a generic site banner/logo graphic, not a
+              // representative photo (same scraper-artifact pattern as
+              // heroHeading above) — prefer the second image when present.
+              src={content.heroImages[1] || content.heroImages[0]}
+              alt={hubDisplayName(content.title)}
               className="mx-auto mt-8 max-h-72 w-auto object-contain"
             />
           )}
