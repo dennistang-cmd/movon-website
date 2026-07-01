@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { LeadForm } from "./LeadForm";
 
@@ -72,5 +72,15 @@ describe("LeadForm", () => {
       expect.stringContaining("https://wa.me/60176868123?text="),
       "_blank"
     );
+  });
+
+  it("lists every real product from the content index, grouped by collection", () => {
+    render(<LeadForm whatsappNumber="60176868123" />);
+    const select = screen.getByLabelText(/I'm interested in/i);
+    const options = within(select).getAllByRole("option").map((o) => o.textContent);
+    expect(options).toContain("MOVON SnowMate 1.0HP (V Series)");
+    expect(options).toContain("MoveMate");
+    expect(options).toContain("Milux Esthétique Chimney Hood (MHC-S9499V)");
+    expect(options.length).toBe(23); // 22 products + the placeholder "Select one..."
   });
 });

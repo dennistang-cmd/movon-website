@@ -5,20 +5,9 @@ import {
   type LeadFormValues,
 } from "../lib/validation";
 import { buildLeadMessage, buildWhatsAppLink } from "../lib/whatsapp";
+import { pagesBySlug, productSlugs } from "../content";
 
-const PRODUCTS = [
-  "MOVON DuoMate+ 10.7 (M Series) - Hyper Boost Washer Dryer",
-  "MOVON ChillMate+ 601L (M Series) - Smart Space Refrigerator",
-  "MOVON SnowMate (V Series) 1.0 HP / 1.5 HP - Smart Air Conditioner",
-  "MOVON WashMate 9kg (M Series) - Fully Automatic Front Loading Washing Machine",
-  "MOVON DuoMate 10.6 (V Series) - Ultra-Slim Smart Washer Dryer",
-  "MOVON CoolMate 418L (M Series) - Multi Door Refrigerator",
-  "MOVON ChillMate 508L (V Series) - Smart AI Refrigerator",
-  "MOVON LockMate - Smart Lock",
-  "MOVON StrollMate - stroller",
-  "MOVON FoldMate - stroller",
-  "MOVON Expert Service Voucher (Baby Gear Cleaning service/Baby Mattress cleaning)",
-];
+const PRODUCTS = productSlugs.map((slug) => pagesBySlug[slug].heroHeading);
 
 const EMPTY_FORM: LeadFormValues = {
   fullName: "",
