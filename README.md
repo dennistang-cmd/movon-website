@@ -1,35 +1,54 @@
-# React + TypeScript + Vite
+# MOVON Rent-To-Own Landing Page (Jeremy)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A visual clone of `movon.cc/jeremy?agent=jeremy` — MOVON's rent-to-own landing page
+for sales agent Jeremy Lee Boon Li — rebuilt with React, TypeScript, and Tailwind
+CSS. Built from live screenshots and browser inspection, not copied source.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Vite + React 19 + TypeScript + Tailwind CSS v4 + Vitest + React Testing Library.
+
+## Development
+
+```bash
+npm install
+npm run dev       # local dev server
+npm test          # run the test suite (50 tests)
+npm run build     # production build to dist/
+npm run preview   # preview the production build locally
+npm run lint      # oxlint
+```
+
+## Project structure
+
+```
+src/
+  agents.ts              # agent registry (name, title, WhatsApp number, slug, photo)
+  hooks/useAgent.ts       # resolves the current agent from the ?agent= query param
+  components/             # one file per page section, assembled in App.tsx
+  lib/
+    validation.ts         # Malaysia phone format + lead form validation rules
+    whatsapp.ts            # WhatsApp message + wa.me link builders
+public/assets/             # downloaded real Movon marketing images
+```
+
+Visiting `/?agent=jeremy` resolves Jeremy's WhatsApp number and photo throughout
+the page (lead form, agent card, mobile sticky bar). An unknown or missing
+`agent` param falls back to the default agent.
+
+## Lead form
+
+Collects name, phone, email, installation address, product of interest, and an
+emergency contact (name/phone/relationship). Validates Malaysia phone numbers
+(local `01X...` or `60...`/`+60...` formats) and rejects a submission where the
+customer and emergency phone numbers match. On successful submit it opens a
+prefilled WhatsApp chat with the agent — there is no backend and no data is
+persisted server-side.
 
 ## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+The React Compiler is not enabled in this project (default Vite template
+behavior). To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
 ## Deployment (Cloudflare Pages)
 
@@ -52,4 +71,3 @@ See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rule
 
 This is a fully static build with no environment variables or backend — the lead
 form opens WhatsApp directly client-side and nothing is persisted server-side.
-
