@@ -1,0 +1,4267 @@
+{
+  "startUrl": "https://movon.cc/space?agent=jeremy",
+  "agentQuery": "agent=jeremy",
+  "crawledAt": "2026-07-01T02:40:58.116Z",
+  "internalPages": [
+    "https://movon.cc/baby?agent=jeremy",
+    "https://movon.cc/babywipes?agent=jeremy",
+    "https://movon.cc/buddymate?agent=jeremy",
+    "https://movon.cc/chillmate?agent=jeremy",
+    "https://movon.cc/chillmateplus?agent=jeremy",
+    "https://movon.cc/choice?agent=jeremy",
+    "https://movon.cc/coolmate?agent=jeremy",
+    "https://movon.cc/duomate?agent=jeremy",
+    "https://movon.cc/duomateplus?agent=jeremy",
+    "https://movon.cc/expert?agent=jeremy",
+    "https://movon.cc/foldmate?agent=jeremy",
+    "https://movon.cc/lockmate?agent=jeremy",
+    "https://movon.cc/mghf255t?agent=jeremy",
+    "https://movon.cc/mghf266l?agent=jeremy",
+    "https://movon.cc/mghs9022?agent=jeremy",
+    "https://movon.cc/mhcs9199?agent=jeremy",
+    "https://movon.cc/mhcs9499v?agent=jeremy",
+    "https://movon.cc/mhs432w?agent=jeremy",
+    "https://movon.cc/movemate?agent=jeremy",
+    "https://movon.cc/snowmate10hp?agent=jeremy",
+    "https://movon.cc/snowmate15hp?agent=jeremy",
+    "https://movon.cc/space?agent=jeremy",
+    "https://movon.cc/strollmate?agent=jeremy",
+    "https://movon.cc/travelkit?agent=jeremy",
+    "https://movon.cc/valuemate?agent=jeremy",
+    "https://movon.cc/washmate?agent=jeremy"
+  ],
+  "externalAllowed": [
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20SnowMate%201.0HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20SnowMate%201.0HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20SnowMate%201.5HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20SnowMate%201.5HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20DuoMate%20Plus%2010/6KG",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20DuoMate%20Plus%2010/6KG",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20DuoMate%2010.6KG",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20DuoMate%2010.6KG",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20WashMate%209KG",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20WashMate%209KG",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ChillMate%20Plus%20601L",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ChillMate%20Plus%20601L",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/chillmateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ChillMate%20508L",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ChillMate%20508L",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20CoolMate%20418L",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20CoolMate%20418L",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20LockMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20LockMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Produk%20Movon%20Baby",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Produk%20Movon%20Baby",
+      "text": "Jeremy (online) Chat Now via Whatsapp",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://www.facebook.com/share/17nsZsfEGb/",
+      "normalized": "https://www.facebook.com/share/17nsZsfEGb/",
+      "text": "Facebook",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://www.tiktok.com/@changsinletrikmalaysia?_r=1&_t=ZS-93bzakA72rE",
+      "normalized": "https://www.tiktok.com/@changsinletrikmalaysia?_r=1&_t=ZS-93bzakA72rE",
+      "text": "Tiktok",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20MoveMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20MoveMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ValueMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ValueMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20BuddyMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20BuddyMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20FoldMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20FoldMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20StrollMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20StrollMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20TravelKit",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20TravelKit",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20Premium%20Baby%20Wipes",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20Premium%20Baby%20Wipes",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/babywipes?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20perkhidmatan%20Movon%20Expert%20untuk%201%20baucar",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20perkhidmatan%20Movon%20Expert%20untuk%201%20baucar",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20perkhidmatan%20Movon%20Expert%20untuk%206%20baucar",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20perkhidmatan%20Movon%20Expert%20untuk%206%20baucar",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20perkhidmatan%20Movon%20Expert%20untuk%2012%20baucar",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20perkhidmatan%20Movon%20Expert%20untuk%2012%20baucar",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20perkhidmatan%20Movon%20Expert%20untuk%201%20baucar%20cucian%20tilam",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20perkhidmatan%20Movon%20Expert%20untuk%201%20baucar%20cucian%20tilam",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20Chimney%20Hood%20(MHC-S9499V)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20Chimney%20Hood%20(MHC-S9499V)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20Chimney%20Hood%20%20(MHC-S9199)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20Chimney%20Hood%20%20(MHC-S9199)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Classique%20Digital%20%20Slim%20Hood%20(MHS-432W)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Classique%20Digital%20%20Slim%20Hood%20(MHS-432W)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20%20PyroMatrix%20Octablaze%20Hob%20(MGH-S9022)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20%20PyroMatrix%20Octablaze%20Hob%20(MGH-S9022)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20FlexiFlip%20Hob%20(MGH-F266L)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20FlexiFlip%20Hob%20(MGH-F266L)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20Definite%20Hob%20(MGH-F255T)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20Definite%20Hob%20(MGH-F255T)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20combo%20deal%20Milux%20Hood%20&%20Hob",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20combo%20deal%20Milux%20Hood%20&%20Hob",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20aircond%201.0HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20aircond%201.0HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Washmate%209KG%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Washmate%209KG%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2060%20bulan%20aircond%201.0HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2060%20bulan%20aircond%201.0HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20SnowMate%201.0HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20SnowMate%201.0HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20aircond%201.5HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20aircond%201.5HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2060%20bulan%20aircond%201.5HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2060%20bulan%20aircond%201.5HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20SnowMate%201.5HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20SnowMate%201.5HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20DuoMate%20Plus%2010/7KG",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20DuoMate%20Plus%2010/7KG",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20%20DuoMate%20Plus%2010/7KG",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20%20DuoMate%20Plus%2010/7KG",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20DuoMate%20Plus%2010/7KG",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20DuoMate%20Plus%2010/7KG",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2048%20bulan%20%20DuoMate%20Plus%2010/7KG",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2048%20bulan%20%20DuoMate%20Plus%2010/7KG",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20DuoMate%20Plus%2010/7KG",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20DuoMate%20Plus%2010/7KG",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20DuoMate%2010.6KG%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20DuoMate%2010.6KG%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20DuoMate%2010.6KG%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20DuoMate%2010.6KG%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20DuoMate%2010.6KG%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20DuoMate%2010.6KG%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2048%20bulan%20DuoMate%2010.6KG%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2048%20bulan%20DuoMate%2010.6KG%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20Washmate%209KG%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20Washmate%209KG%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20Washmate%209KG%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20Washmate%209KG%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20ChillMate%20508L%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20ChillMate%20508L%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2048%20bulan%20Washmate%209KG%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2048%20bulan%20Washmate%209KG%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20ChillMateChillMate%20Plus%20601L%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20ChillMateChillMate%20Plus%20601L%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/chillmateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20A%20ChillMateChillMate%20Plus%20601L%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20A%20ChillMateChillMate%20Plus%20601L%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/chillmateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20ChillMate%20508L%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20ChillMate%20508L%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20A%20ChillMate%20508L%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20A%20ChillMate%20508L%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20B%20ChillMate%20508L%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20B%20ChillMate%20508L%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20CoolMate%20418L%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20CoolMate%20418L%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20CoolMate%20418L%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20CoolMate%20418L%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20A%20CoolMate%20418L%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20A%20CoolMate%20418L%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20B%20CoolMate%20418L%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20B%20CoolMate%20418L%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20bare%20unit%20LockMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20bare%20unit%20LockMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20LockMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20LockMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20LockMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20LockMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20LockMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20LockMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Outright%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Outright%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2060%20Bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2060%20Bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2048%20Bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2048%20Bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2036%20Bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2036%20Bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20ValueMate%20Outright%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20ValueMate%20Outright%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20ValueMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20ValueMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate%20Outright%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate%20Outright%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate%20Rental%2060%20Bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate%20Rental%2060%20Bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate%20Rental%2048%20Bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate%20Rental%2048%20Bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate%20Rental%2036%20Bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate%20Rental%2036%20Bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20Outright%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20Outright%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20rental%2060%20bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20rental%2060%20bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20rental%2060%48bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20rental%2060%48bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20Outright%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20Outright%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20rental%2060%20bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20rental%2060%20bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20rental%2060%48bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20rental%2060%48bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20Travelkit%203in1",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20Travelkit%203in1",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/travelkit?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Esth%C3%A9tique%20Chimney%20Hood%20(MHC-S9499V)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Esth%C3%A9tique%20Chimney%20Hood%20(MHC-S9499V)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Esth%C3%A9tique%20Chimney%20Hood%20(MHC-S9199)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Esth%C3%A9tique%20Chimney%20Hood%20(MHC-S9199)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mhcs9199?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Classique%20Digital%20Slim%20Hood%20(MHS-432W)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Classique%20Digital%20Slim%20Hood%20(MHS-432W)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mhs432w?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20Definite%20(MGH-F255T)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20Definite%20(MGH-F255T)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mghf255t?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20FlexiFlip%20(MGH-F266L)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20FlexiFlip%20(MGH-F266L)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mghf266l?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20PyroMatrix%20Octablaze%20(MGH-S9022)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20PyroMatrix%20Octablaze%20(MGH-S9022)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mghs9022?agent=jeremy",
+      "kind": "external-allowed"
+    }
+  ],
+  "externalOther": [
+    {
+      "url": "https://sales.movon.com.my/Estore/MOVON-SPACE/S25754-BF7FF4?agent=jeremy",
+      "normalized": "https://sales.movon.com.my/Estore/MOVON-SPACE/S25754-BF7FF4?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/mghs9022?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://sales.movon.com.my/Estore/MOVON-BABY/S25754-BF7FF4?agent=jeremy",
+      "normalized": "https://sales.movon.com.my/Estore/MOVON-BABY/S25754-BF7FF4?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://sales.movon.com.my/Estore/MOVON-EXPERT/S25754-BF7FF4?agent=jeremy",
+      "normalized": "https://sales.movon.com.my/Estore/MOVON-EXPERT/S25754-BF7FF4?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://sales.movon.com.my/Estore/MOVON-CHOICE/S25754-BF7FF4?agent=jeremy",
+      "normalized": "https://sales.movon.com.my/Estore/MOVON-CHOICE/S25754-BF7FF4?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-other"
+    }
+  ],
+  "allLinks": [
+    {
+      "url": "https://movon.cc/space?agent=jeremy#content",
+      "normalized": "https://movon.cc/space?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/space?agent=jeremy#promo",
+      "normalized": "https://movon.cc/space?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/space?agent=jeremy#",
+      "normalized": "https://movon.cc/space?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/space?agent=jeremy#",
+      "normalized": "https://movon.cc/space?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/space?agent=jeremy#",
+      "normalized": "https://movon.cc/space?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/space?agent=jeremy#",
+      "normalized": "https://movon.cc/space?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/space?agent=jeremy#aircond",
+      "normalized": "https://movon.cc/space?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/space?agent=jeremy#laundry",
+      "normalized": "https://movon.cc/space?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/space?agent=jeremy#fridge",
+      "normalized": "https://movon.cc/space?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/space?agent=jeremy#lock",
+      "normalized": "https://movon.cc/space?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20SnowMate%201.0HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20SnowMate%201.0HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "normalized": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20SnowMate%201.5HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20SnowMate%201.5HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "normalized": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20DuoMate%20Plus%2010/6KG",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20DuoMate%20Plus%2010/6KG",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/duomateplus?agent=jeremy",
+      "normalized": "https://movon.cc/duomateplus?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20DuoMate%2010.6KG",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20DuoMate%2010.6KG",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/duomate?agent=jeremy",
+      "normalized": "https://movon.cc/duomate?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20WashMate%209KG",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20WashMate%209KG",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/washmate?agent=jeremy",
+      "normalized": "https://movon.cc/washmate?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ChillMate%20Plus%20601L",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ChillMate%20Plus%20601L",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/chillmateplus?agent=jeremy",
+      "normalized": "https://movon.cc/chillmateplus?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ChillMate%20508L",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ChillMate%20508L",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/chillmate?agent=jeremy",
+      "normalized": "https://movon.cc/chillmate?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20CoolMate%20418L",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20CoolMate%20418L",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/coolmate?agent=jeremy",
+      "normalized": "https://movon.cc/coolmate?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20LockMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20LockMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/lockmate?agent=jeremy",
+      "normalized": "https://movon.cc/lockmate?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Produk%20Movon%20Baby",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Produk%20Movon%20Baby",
+      "text": "Jeremy (online)",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://www.facebook.com/share/17nsZsfEGb/",
+      "normalized": "https://www.facebook.com/share/17nsZsfEGb/",
+      "text": "Facebook",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://www.tiktok.com/@changsinletrikmalaysia?_r=1&_t=ZS-93bzakA72rE",
+      "normalized": "https://www.tiktok.com/@changsinletrikmalaysia?_r=1&_t=ZS-93bzakA72rE",
+      "text": "Tiktok",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://sales.movon.com.my/Estore/MOVON-SPACE/S25754-BF7FF4?agent=jeremy",
+      "normalized": "https://sales.movon.com.my/Estore/MOVON-SPACE/S25754-BF7FF4?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/space?agent=jeremy#",
+      "normalized": "https://movon.cc/space?agent=jeremy",
+      "text": "Home",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://sales.movon.com.my/Estore/MOVON-SPACE/S25754-BF7FF4?agent=jeremy",
+      "normalized": "https://sales.movon.com.my/Estore/MOVON-SPACE/S25754-BF7FF4?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/space?agent=jeremy#produk",
+      "normalized": "https://movon.cc/space?agent=jeremy",
+      "text": "Produk",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/space?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/baby?agent=jeremy#content",
+      "normalized": "https://movon.cc/baby?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/baby?agent=jeremy#promo",
+      "normalized": "https://movon.cc/baby?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/baby?agent=jeremy#",
+      "normalized": "https://movon.cc/baby?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/baby?agent=jeremy#",
+      "normalized": "https://movon.cc/baby?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/baby?agent=jeremy#",
+      "normalized": "https://movon.cc/baby?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/baby?agent=jeremy#",
+      "normalized": "https://movon.cc/baby?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/baby?agent=jeremy#carseat",
+      "normalized": "https://movon.cc/baby?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/baby?agent=jeremy#stroller",
+      "normalized": "https://movon.cc/baby?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20MoveMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20MoveMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/movemate?agent=jeremy",
+      "normalized": "https://movon.cc/movemate?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ValueMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ValueMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/valuemate?agent=jeremy",
+      "normalized": "https://movon.cc/valuemate?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ValueMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ValueMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/valuemate?agent=jeremy",
+      "normalized": "https://movon.cc/valuemate?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20BuddyMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20BuddyMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/buddymate?agent=jeremy",
+      "normalized": "https://movon.cc/buddymate?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20FoldMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20FoldMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/foldmate?agent=jeremy",
+      "normalized": "https://movon.cc/foldmate?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20StrollMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20StrollMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/strollmate?agent=jeremy",
+      "normalized": "https://movon.cc/strollmate?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20TravelKit",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20TravelKit",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/travelkit?agent=jeremy",
+      "normalized": "https://movon.cc/travelkit?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20Premium%20Baby%20Wipes",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20Premium%20Baby%20Wipes",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/babywipes?agent=jeremy",
+      "normalized": "https://movon.cc/babywipes?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/baby?agent=jeremy#",
+      "normalized": "https://movon.cc/baby?agent=jeremy",
+      "text": "Pelan mampu milik",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Produk%20Movon%20Baby",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Produk%20Movon%20Baby",
+      "text": "Jeremy (online)",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://www.facebook.com/share/17nsZsfEGb/",
+      "normalized": "https://www.facebook.com/share/17nsZsfEGb/",
+      "text": "Facebook",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://www.tiktok.com/@changsinletrikmalaysia?_r=1&_t=ZS-93bzakA72rE",
+      "normalized": "https://www.tiktok.com/@changsinletrikmalaysia?_r=1&_t=ZS-93bzakA72rE",
+      "text": "Tiktok",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://sales.movon.com.my/Estore/MOVON-BABY/S25754-BF7FF4?agent=jeremy",
+      "normalized": "https://sales.movon.com.my/Estore/MOVON-BABY/S25754-BF7FF4?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/baby?agent=jeremy#",
+      "normalized": "https://movon.cc/baby?agent=jeremy",
+      "text": "Home",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://sales.movon.com.my/Estore/MOVON-BABY/S25754-BF7FF4?agent=jeremy",
+      "normalized": "https://sales.movon.com.my/Estore/MOVON-BABY/S25754-BF7FF4?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/baby?agent=jeremy#produk",
+      "normalized": "https://movon.cc/baby?agent=jeremy",
+      "text": "Produk",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/baby?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/expert?agent=jeremy#content",
+      "normalized": "https://movon.cc/expert?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/expert?agent=jeremy#promo",
+      "normalized": "https://movon.cc/expert?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/expert?agent=jeremy#",
+      "normalized": "https://movon.cc/expert?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/expert?agent=jeremy#",
+      "normalized": "https://movon.cc/expert?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/expert?agent=jeremy#",
+      "normalized": "https://movon.cc/expert?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/expert?agent=jeremy#",
+      "normalized": "https://movon.cc/expert?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20perkhidmatan%20Movon%20Expert%20untuk%201%20baucar",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20perkhidmatan%20Movon%20Expert%20untuk%201%20baucar",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20perkhidmatan%20Movon%20Expert%20untuk%206%20baucar",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20perkhidmatan%20Movon%20Expert%20untuk%206%20baucar",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20perkhidmatan%20Movon%20Expert%20untuk%2012%20baucar",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20perkhidmatan%20Movon%20Expert%20untuk%2012%20baucar",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20perkhidmatan%20Movon%20Expert%20untuk%201%20baucar%20cucian%20tilam",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20perkhidmatan%20Movon%20Expert%20untuk%201%20baucar%20cucian%20tilam",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Produk%20Movon%20Baby",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Produk%20Movon%20Baby",
+      "text": "Jeremy (online)",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://www.facebook.com/share/17nsZsfEGb/",
+      "normalized": "https://www.facebook.com/share/17nsZsfEGb/",
+      "text": "Facebook",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://www.tiktok.com/@changsinletrikmalaysia?_r=1&_t=ZS-93bzakA72rE",
+      "normalized": "https://www.tiktok.com/@changsinletrikmalaysia?_r=1&_t=ZS-93bzakA72rE",
+      "text": "Tiktok",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://sales.movon.com.my/Estore/MOVON-EXPERT/S25754-BF7FF4?agent=jeremy",
+      "normalized": "https://sales.movon.com.my/Estore/MOVON-EXPERT/S25754-BF7FF4?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/expert?agent=jeremy#",
+      "normalized": "https://movon.cc/expert?agent=jeremy",
+      "text": "Home",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://sales.movon.com.my/Estore/MOVON-EXPERT/S25754-BF7FF4?agent=jeremy",
+      "normalized": "https://sales.movon.com.my/Estore/MOVON-EXPERT/S25754-BF7FF4?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/expert?agent=jeremy#produk",
+      "normalized": "https://movon.cc/expert?agent=jeremy",
+      "text": "Produk",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/expert?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/choice?agent=jeremy#content",
+      "normalized": "https://movon.cc/choice?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/choice?agent=jeremy#promo",
+      "normalized": "https://movon.cc/choice?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/choice?agent=jeremy#",
+      "normalized": "https://movon.cc/choice?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/choice?agent=jeremy#",
+      "normalized": "https://movon.cc/choice?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/choice?agent=jeremy#",
+      "normalized": "https://movon.cc/choice?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/choice?agent=jeremy#",
+      "normalized": "https://movon.cc/choice?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20Chimney%20Hood%20(MHC-S9499V)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20Chimney%20Hood%20(MHC-S9499V)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "normalized": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20Chimney%20Hood%20%20(MHC-S9199)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20Chimney%20Hood%20%20(MHC-S9199)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/mhcs9199?agent=jeremy",
+      "normalized": "https://movon.cc/mhcs9199?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Classique%20Digital%20%20Slim%20Hood%20(MHS-432W)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Classique%20Digital%20%20Slim%20Hood%20(MHS-432W)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/mhs432w?agent=jeremy",
+      "normalized": "https://movon.cc/mhs432w?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20%20PyroMatrix%20Octablaze%20Hob%20(MGH-S9022)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20%20PyroMatrix%20Octablaze%20Hob%20(MGH-S9022)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/mghf255t?agent=jeremy",
+      "normalized": "https://movon.cc/mghf255t?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20FlexiFlip%20Hob%20(MGH-F266L)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20FlexiFlip%20Hob%20(MGH-F266L)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/mghf266l?agent=jeremy",
+      "normalized": "https://movon.cc/mghf266l?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20Definite%20Hob%20(MGH-F255T)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Esth%C3%A9tique%20Definite%20Hob%20(MGH-F255T)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/mghs9022?agent=jeremy",
+      "normalized": "https://movon.cc/mghs9022?agent=jeremy",
+      "text": "Produk Info",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20combo%20deal%20Milux%20Hood%20&%20Hob",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20combo%20deal%20Milux%20Hood%20&%20Hob",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://www.facebook.com/share/17nsZsfEGb/",
+      "normalized": "https://www.facebook.com/share/17nsZsfEGb/",
+      "text": "Facebook",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://www.tiktok.com/@changsinletrikmalaysia?_r=1&_t=ZS-93bzakA72rE",
+      "normalized": "https://www.tiktok.com/@changsinletrikmalaysia?_r=1&_t=ZS-93bzakA72rE",
+      "text": "Tiktok",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Produk%20Movon%20Baby",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Produk%20Movon%20Baby",
+      "text": "Jeremy (online) Chat Now via Whatsapp",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://sales.movon.com.my/Estore/MOVON-CHOICE/S25754-BF7FF4?agent=jeremy",
+      "normalized": "https://sales.movon.com.my/Estore/MOVON-CHOICE/S25754-BF7FF4?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/choice?agent=jeremy#",
+      "normalized": "https://movon.cc/choice?agent=jeremy",
+      "text": "Home",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://sales.movon.com.my/Estore/MOVON-CHOICE/S25754-BF7FF4?agent=jeremy",
+      "normalized": "https://sales.movon.com.my/Estore/MOVON-CHOICE/S25754-BF7FF4?agent=jeremy",
+      "text": "",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/choice?agent=jeremy#produk",
+      "normalized": "https://movon.cc/choice?agent=jeremy",
+      "text": "Produk",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/choice?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/snowmate10hp?agent=jeremy#content",
+      "normalized": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/snowmate10hp?agent=jeremy#promo",
+      "normalized": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/snowmate10hp?agent=jeremy#",
+      "normalized": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/snowmate10hp?agent=jeremy#",
+      "normalized": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/snowmate10hp?agent=jeremy#",
+      "normalized": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/snowmate10hp?agent=jeremy#",
+      "normalized": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20aircond%201.0HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20aircond%201.0HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Washmate%209KG%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Washmate%209KG%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2060%20bulan%20aircond%201.0HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2060%20bulan%20aircond%201.0HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/snowmate10hp?agent=jeremy#kerjatambahan",
+      "normalized": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "text": "Senarai Harga Kerja Tambahan",
+      "source": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/snowmate10hp?agent=jeremy#",
+      "normalized": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20SnowMate%201.0HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20SnowMate%201.0HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/snowmate15hp?agent=jeremy#content",
+      "normalized": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/snowmate15hp?agent=jeremy#promo",
+      "normalized": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/snowmate15hp?agent=jeremy#",
+      "normalized": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/snowmate15hp?agent=jeremy#",
+      "normalized": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/snowmate15hp?agent=jeremy#",
+      "normalized": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/snowmate15hp?agent=jeremy#",
+      "normalized": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20aircond%201.5HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20aircond%201.5HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Washmate%209KG%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Washmate%209KG%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2060%20bulan%20aircond%201.5HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2060%20bulan%20aircond%201.5HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/snowmate15hp?agent=jeremy#kerjatambahan",
+      "normalized": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "text": "Senarai Harga Kerja Tambahan",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20SnowMate%201.5HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20SnowMate%201.5HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/snowmate15hp?agent=jeremy#",
+      "normalized": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20SnowMate%201.5HP",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20SnowMate%201.5HP",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/duomateplus?agent=jeremy#content",
+      "normalized": "https://movon.cc/duomateplus?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/duomateplus?agent=jeremy#promo",
+      "normalized": "https://movon.cc/duomateplus?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/duomateplus?agent=jeremy#",
+      "normalized": "https://movon.cc/duomateplus?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/duomateplus?agent=jeremy#",
+      "normalized": "https://movon.cc/duomateplus?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/duomateplus?agent=jeremy#",
+      "normalized": "https://movon.cc/duomateplus?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/duomateplus?agent=jeremy#",
+      "normalized": "https://movon.cc/duomateplus?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery001.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery001.png",
+      "text": "",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery005a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery005a.png",
+      "text": "",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery002.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery002.png",
+      "text": "",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery006a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery006a.png",
+      "text": "",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery004a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery004a.png",
+      "text": "",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery003.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery003.png",
+      "text": "",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery008a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery008a.png",
+      "text": "",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery007.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery007.png",
+      "text": "",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20DuoMate%20Plus%2010/7KG",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20DuoMate%20Plus%2010/7KG",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20%20DuoMate%20Plus%2010/7KG",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20%20DuoMate%20Plus%2010/7KG",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20DuoMate%20Plus%2010/7KG",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20DuoMate%20Plus%2010/7KG",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/duomateplus?agent=jeremy#",
+      "normalized": "https://movon.cc/duomateplus?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2048%20bulan%20%20DuoMate%20Plus%2010/7KG",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2048%20bulan%20%20DuoMate%20Plus%2010/7KG",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/duomateplus?agent=jeremy#",
+      "normalized": "https://movon.cc/duomateplus?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20DuoMate%20Plus%2010/7KG",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20DuoMate%20Plus%2010/7KG",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/duomateplus?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/duomate?agent=jeremy#content",
+      "normalized": "https://movon.cc/duomate?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/duomate?agent=jeremy#promo",
+      "normalized": "https://movon.cc/duomate?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/duomate?agent=jeremy#",
+      "normalized": "https://movon.cc/duomate?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/duomate?agent=jeremy#",
+      "normalized": "https://movon.cc/duomate?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/duomate?agent=jeremy#",
+      "normalized": "https://movon.cc/duomate?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/duomate?agent=jeremy#",
+      "normalized": "https://movon.cc/duomate?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery001.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery001.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery005a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery005a.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery002.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery002.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery006a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery006a.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery004a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery004a.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery003.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery003.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery008a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery008a.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery007.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery007.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20DuoMate%2010.6KG%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20DuoMate%2010.6KG%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20DuoMate%2010.6KG%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20DuoMate%2010.6KG%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20DuoMate%2010.6KG%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20DuoMate%2010.6KG%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/duomate?agent=jeremy#",
+      "normalized": "https://movon.cc/duomate?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2048%20bulan%20DuoMate%2010.6KG%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2048%20bulan%20DuoMate%2010.6KG%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery001.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery001.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery008.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery008.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery006.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery006.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery005.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery005.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery003.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery003.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery004.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery004.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery002.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery002.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery007.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery007.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery002.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery002.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery007.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery007.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery004.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery004.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery006.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery006.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery008.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery008.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery003.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery003.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery005.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery005.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery001.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery001.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery006.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery006.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery001.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery001.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery003.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery003.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery002.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery002.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery008.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery008.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery004.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery004.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery007.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery007.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery005.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery005.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery002.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery002.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery008.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery008.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery007.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery007.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery005.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery005.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery003.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery003.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery001.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery001.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery004.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery004.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery006.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery006.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery001.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery001.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery006.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery006.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery007.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery007.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery002.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery002.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery005.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery005.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery008.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery008.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery003.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery003.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery004.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery004.png",
+      "text": "",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/duomate?agent=jeremy#",
+      "normalized": "https://movon.cc/duomate?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20DuoMate%2010.6KG%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20DuoMate%2010.6KG%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/duomate?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/washmate?agent=jeremy#content",
+      "normalized": "https://movon.cc/washmate?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/washmate?agent=jeremy#promo",
+      "normalized": "https://movon.cc/washmate?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/washmate?agent=jeremy#",
+      "normalized": "https://movon.cc/washmate?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/washmate?agent=jeremy#",
+      "normalized": "https://movon.cc/washmate?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/washmate?agent=jeremy#",
+      "normalized": "https://movon.cc/washmate?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/washmate?agent=jeremy#",
+      "normalized": "https://movon.cc/washmate?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery001.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery001.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery005a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery005a.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery002.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery002.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery006a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery006a.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery004a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery004a.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery003.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery003.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery008a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery008a.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery007.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery007.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20Washmate%209KG%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20Washmate%209KG%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Washmate%209KG%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Washmate%209KG%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20Washmate%209KG%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2036%20bulan%20Washmate%209KG%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/washmate?agent=jeremy#",
+      "normalized": "https://movon.cc/washmate?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20ChillMate%20508L%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20ChillMate%20508L%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2048%20bulan%20Washmate%209KG%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%2048%20bulan%20Washmate%209KG%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery003.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery003.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery008.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery008.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery007.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery007.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery004.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery004.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery002.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery002.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery006.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery006.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery005.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery005.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery001.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery001.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery006.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery006.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery005.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery005.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery004.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery004.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery003.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery003.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery001.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery001.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery007.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery007.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery008.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery008.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery002.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery002.png",
+      "text": "",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/washmate?agent=jeremy#",
+      "normalized": "https://movon.cc/washmate?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Washmate%209KG%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Washmate%209KG%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/washmate?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/chillmateplus?agent=jeremy#content",
+      "normalized": "https://movon.cc/chillmateplus?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/chillmateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/chillmateplus?agent=jeremy#promo",
+      "normalized": "https://movon.cc/chillmateplus?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/chillmateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/chillmateplus?agent=jeremy#",
+      "normalized": "https://movon.cc/chillmateplus?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/chillmateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/chillmateplus?agent=jeremy#",
+      "normalized": "https://movon.cc/chillmateplus?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/chillmateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/chillmateplus?agent=jeremy#",
+      "normalized": "https://movon.cc/chillmateplus?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/chillmateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/chillmateplus?agent=jeremy#",
+      "normalized": "https://movon.cc/chillmateplus?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/chillmateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20ChillMateChillMate%20Plus%20601L%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20ChillMateChillMate%20Plus%20601L%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/chillmateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ChillMate%20Plus%20601L",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ChillMate%20Plus%20601L",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/chillmateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20A%20ChillMateChillMate%20Plus%20601L%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20A%20ChillMateChillMate%20Plus%20601L%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/chillmateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/chillmateplus?agent=jeremy#",
+      "normalized": "https://movon.cc/chillmateplus?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/chillmateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/chillmateplus?agent=jeremy#",
+      "normalized": "https://movon.cc/chillmateplus?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/chillmateplus?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ChillMate%20Plus%20601L",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ChillMate%20Plus%20601L",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/chillmateplus?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/chillmateplus?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/chillmate?agent=jeremy#content",
+      "normalized": "https://movon.cc/chillmate?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/chillmate?agent=jeremy#promo",
+      "normalized": "https://movon.cc/chillmate?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/chillmate?agent=jeremy#",
+      "normalized": "https://movon.cc/chillmate?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/chillmate?agent=jeremy#",
+      "normalized": "https://movon.cc/chillmate?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/chillmate?agent=jeremy#",
+      "normalized": "https://movon.cc/chillmate?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/chillmate?agent=jeremy#",
+      "normalized": "https://movon.cc/chillmate?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20ChillMate%20508L%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20ChillMate%20508L%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20ChillMate%20508L%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20ChillMate%20508L%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20A%20ChillMate%20508L%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20A%20ChillMate%20508L%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/chillmate?agent=jeremy#",
+      "normalized": "https://movon.cc/chillmate?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20B%20ChillMate%20508L%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20B%20ChillMate%20508L%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/chillmate?agent=jeremy#",
+      "normalized": "https://movon.cc/chillmate?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20ChillMate%20508L%20(VSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20ChillMate%20508L%20(VSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/chillmate?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/coolmate?agent=jeremy#content",
+      "normalized": "https://movon.cc/coolmate?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/coolmate?agent=jeremy#promo",
+      "normalized": "https://movon.cc/coolmate?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/coolmate?agent=jeremy#",
+      "normalized": "https://movon.cc/coolmate?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/coolmate?agent=jeremy#",
+      "normalized": "https://movon.cc/coolmate?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/coolmate?agent=jeremy#",
+      "normalized": "https://movon.cc/coolmate?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/coolmate?agent=jeremy#",
+      "normalized": "https://movon.cc/coolmate?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery001.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery001.png",
+      "text": "",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery002.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery002.png",
+      "text": "",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery003.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery003.png",
+      "text": "",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery004.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery004.png",
+      "text": "",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery005.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery005.png",
+      "text": "",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery006.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery006.png",
+      "text": "",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery007.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery007.png",
+      "text": "",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery008.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/coolmate-gallery008.png",
+      "text": "",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20CoolMate%20418L%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20CoolMate%20418L%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20CoolMate%20418L%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20CoolMate%20418L%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20A%20CoolMate%20418L%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20A%20CoolMate%20418L%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/coolmate?agent=jeremy#",
+      "normalized": "https://movon.cc/coolmate?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20B%20CoolMate%20418L%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Plan%20B%20CoolMate%20418L%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/coolmate?agent=jeremy#",
+      "normalized": "https://movon.cc/coolmate?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20CoolMate%20418L%20(MSeries)%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20CoolMate%20418L%20(MSeries)%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/coolmate?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/lockmate?agent=jeremy#content",
+      "normalized": "https://movon.cc/lockmate?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/lockmate?agent=jeremy#promo",
+      "normalized": "https://movon.cc/lockmate?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/lockmate?agent=jeremy#",
+      "normalized": "https://movon.cc/lockmate?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/lockmate?agent=jeremy#",
+      "normalized": "https://movon.cc/lockmate?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/lockmate?agent=jeremy#",
+      "normalized": "https://movon.cc/lockmate?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/lockmate?agent=jeremy#",
+      "normalized": "https://movon.cc/lockmate?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20bare%20unit%20LockMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20bare%20unit%20LockMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20LockMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20LockMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20LockMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20LockMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/lockmate?agent=jeremy#",
+      "normalized": "https://movon.cc/lockmate?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20LockMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20LockMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/lockmate?agent=jeremy#",
+      "normalized": "https://movon.cc/lockmate?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20LockMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20LockMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/lockmate?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/movemate?agent=jeremy#content",
+      "normalized": "https://movon.cc/movemate?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/movemate?agent=jeremy#promo",
+      "normalized": "https://movon.cc/movemate?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/movemate?agent=jeremy#",
+      "normalized": "https://movon.cc/movemate?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/movemate?agent=jeremy#",
+      "normalized": "https://movon.cc/movemate?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/movemate?agent=jeremy#",
+      "normalized": "https://movon.cc/movemate?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/movemate?agent=jeremy#",
+      "normalized": "https://movon.cc/movemate?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery001.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery001.png",
+      "text": "",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery005a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery005a.png",
+      "text": "",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery002.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery002.png",
+      "text": "",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery006a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery006a.png",
+      "text": "",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery004a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery004a.png",
+      "text": "",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery003.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery003.png",
+      "text": "",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery008a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery008a.png",
+      "text": "",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery007.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery007.png",
+      "text": "",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Outright%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Outright%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2060%20Bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2060%20Bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/movemate?agent=jeremy#",
+      "normalized": "https://movon.cc/movemate?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2048%20Bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2048%20Bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2036%20Bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2036%20Bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/movemate?agent=jeremy#",
+      "normalized": "https://movon.cc/movemate?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/movemate?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/valuemate?agent=jeremy#content",
+      "normalized": "https://movon.cc/valuemate?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/valuemate?agent=jeremy#promo",
+      "normalized": "https://movon.cc/valuemate?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/valuemate?agent=jeremy#",
+      "normalized": "https://movon.cc/valuemate?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/valuemate?agent=jeremy#",
+      "normalized": "https://movon.cc/valuemate?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/valuemate?agent=jeremy#",
+      "normalized": "https://movon.cc/valuemate?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/valuemate?agent=jeremy#",
+      "normalized": "https://movon.cc/valuemate?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery001.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery001.png",
+      "text": "",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery005a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery005a.png",
+      "text": "",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery002.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery002.png",
+      "text": "",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery006a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery006a.png",
+      "text": "",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery004a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery004a.png",
+      "text": "",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery003.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery003.png",
+      "text": "",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery008a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery008a.png",
+      "text": "",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery007.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery007.png",
+      "text": "",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20ValueMate%20Outright%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20ValueMate%20Outright%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20ValueMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20ValueMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/valuemate?agent=jeremy#",
+      "normalized": "https://movon.cc/valuemate?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/valuemate?agent=jeremy#",
+      "normalized": "https://movon.cc/valuemate?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20ValueMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20ValueMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/valuemate?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/buddymate?agent=jeremy#content",
+      "normalized": "https://movon.cc/buddymate?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/buddymate?agent=jeremy#promo",
+      "normalized": "https://movon.cc/buddymate?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/buddymate?agent=jeremy#",
+      "normalized": "https://movon.cc/buddymate?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/buddymate?agent=jeremy#",
+      "normalized": "https://movon.cc/buddymate?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/buddymate?agent=jeremy#",
+      "normalized": "https://movon.cc/buddymate?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/buddymate?agent=jeremy#",
+      "normalized": "https://movon.cc/buddymate?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery001.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery001.png",
+      "text": "",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery005a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery005a.png",
+      "text": "",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery002.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery002.png",
+      "text": "",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery006a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery006a.png",
+      "text": "",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery004a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery004a.png",
+      "text": "",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery003.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery003.png",
+      "text": "",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery008a.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery008a.png",
+      "text": "",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery007.png",
+      "normalized": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery007.png",
+      "text": "",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate%20Outright%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate%20Outright%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate%20Rental%2060%20Bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate%20Rental%2060%20Bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/buddymate?agent=jeremy#",
+      "normalized": "https://movon.cc/buddymate?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate%20Rental%2048%20Bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate%20Rental%2048%20Bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate%20Rental%2036%20Bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate%20Rental%2036%20Bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/buddymate?agent=jeremy#",
+      "normalized": "https://movon.cc/buddymate?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20BuddyMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/buddymate?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/foldmate?agent=jeremy#content",
+      "normalized": "https://movon.cc/foldmate?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/foldmate?agent=jeremy#promo",
+      "normalized": "https://movon.cc/foldmate?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/foldmate?agent=jeremy#",
+      "normalized": "https://movon.cc/foldmate?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/foldmate?agent=jeremy#",
+      "normalized": "https://movon.cc/foldmate?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/foldmate?agent=jeremy#",
+      "normalized": "https://movon.cc/foldmate?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/foldmate?agent=jeremy#",
+      "normalized": "https://movon.cc/foldmate?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20Outright%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20Outright%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20rental%2060%20bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20rental%2060%20bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20rental%2060%48bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20rental%2060%48bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/foldmate?agent=jeremy#",
+      "normalized": "https://movon.cc/foldmate?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/foldmate?agent=jeremy#",
+      "normalized": "https://movon.cc/foldmate?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/foldmate?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/strollmate?agent=jeremy#content",
+      "normalized": "https://movon.cc/strollmate?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/strollmate?agent=jeremy#promo",
+      "normalized": "https://movon.cc/strollmate?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/strollmate?agent=jeremy#",
+      "normalized": "https://movon.cc/strollmate?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/strollmate?agent=jeremy#",
+      "normalized": "https://movon.cc/strollmate?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/strollmate?agent=jeremy#",
+      "normalized": "https://movon.cc/strollmate?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/strollmate?agent=jeremy#",
+      "normalized": "https://movon.cc/strollmate?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20Outright%20",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20Outright%20",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20rental%2060%20bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20rental%2060%20bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/strollmate?agent=jeremy#",
+      "normalized": "https://movon.cc/strollmate?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20rental%2060%48bulan",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20rental%2060%48bulan",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/strollmate?agent=jeremy#",
+      "normalized": "https://movon.cc/strollmate?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/strollmate?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/travelkit?agent=jeremy#content",
+      "normalized": "https://movon.cc/travelkit?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/travelkit?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/travelkit?agent=jeremy#promo",
+      "normalized": "https://movon.cc/travelkit?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/travelkit?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/travelkit?agent=jeremy#",
+      "normalized": "https://movon.cc/travelkit?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/travelkit?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/travelkit?agent=jeremy#",
+      "normalized": "https://movon.cc/travelkit?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/travelkit?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/travelkit?agent=jeremy#",
+      "normalized": "https://movon.cc/travelkit?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/travelkit?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/travelkit?agent=jeremy#",
+      "normalized": "https://movon.cc/travelkit?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/travelkit?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20Travelkit%203in1",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20Travelkit%203in1",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/travelkit?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/travelkit?agent=jeremy#",
+      "normalized": "https://movon.cc/travelkit?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/travelkit?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/travelkit?agent=jeremy#",
+      "normalized": "https://movon.cc/travelkit?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/travelkit?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20Travelkit%203in1",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20Travelkit%203in1",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/travelkit?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/travelkit?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/babywipes?agent=jeremy#content",
+      "normalized": "https://movon.cc/babywipes?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/babywipes?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/babywipes?agent=jeremy#promo",
+      "normalized": "https://movon.cc/babywipes?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/babywipes?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/babywipes?agent=jeremy#",
+      "normalized": "https://movon.cc/babywipes?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/babywipes?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/babywipes?agent=jeremy#",
+      "normalized": "https://movon.cc/babywipes?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/babywipes?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/babywipes?agent=jeremy#",
+      "normalized": "https://movon.cc/babywipes?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/babywipes?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/babywipes?agent=jeremy#",
+      "normalized": "https://movon.cc/babywipes?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/babywipes?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20Premium%20Baby%20Wipes",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20Premium%20Baby%20Wipes",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/babywipes?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/babywipes?agent=jeremy#",
+      "normalized": "https://movon.cc/babywipes?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/babywipes?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/babywipes?agent=jeremy#",
+      "normalized": "https://movon.cc/babywipes?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/babywipes?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20Premium%20Baby%20Wipes",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20Premium%20Baby%20Wipes",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/babywipes?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/babywipes?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/mhcs9499v?agent=jeremy#content",
+      "normalized": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhcs9499v?agent=jeremy#promo",
+      "normalized": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhcs9499v?agent=jeremy#",
+      "normalized": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhcs9499v?agent=jeremy#",
+      "normalized": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhcs9499v?agent=jeremy#",
+      "normalized": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhcs9499v?agent=jeremy#",
+      "normalized": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhcs9499v?agent=jeremy#",
+      "normalized": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Esth%C3%A9tique%20Chimney%20Hood%20(MHC-S9499V)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Esth%C3%A9tique%20Chimney%20Hood%20(MHC-S9499V)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/mhcs9499v?agent=jeremy#",
+      "normalized": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Esth%C3%A9tique%20Chimney%20Hood%20(MHC-S9499V)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Esth%C3%A9tique%20Chimney%20Hood%20(MHC-S9499V)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/mhcs9499v?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/mhcs9199?agent=jeremy#content",
+      "normalized": "https://movon.cc/mhcs9199?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/mhcs9199?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhcs9199?agent=jeremy#promo",
+      "normalized": "https://movon.cc/mhcs9199?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/mhcs9199?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhcs9199?agent=jeremy#",
+      "normalized": "https://movon.cc/mhcs9199?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/mhcs9199?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhcs9199?agent=jeremy#",
+      "normalized": "https://movon.cc/mhcs9199?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/mhcs9199?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhcs9199?agent=jeremy#",
+      "normalized": "https://movon.cc/mhcs9199?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/mhcs9199?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhcs9199?agent=jeremy#",
+      "normalized": "https://movon.cc/mhcs9199?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/mhcs9199?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhcs9199?agent=jeremy#",
+      "normalized": "https://movon.cc/mhcs9199?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/mhcs9199?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Esth%C3%A9tique%20Chimney%20Hood%20(MHC-S9199)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Esth%C3%A9tique%20Chimney%20Hood%20(MHC-S9199)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mhcs9199?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/mhcs9199?agent=jeremy#",
+      "normalized": "https://movon.cc/mhcs9199?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/mhcs9199?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Esth%C3%A9tique%20Chimney%20Hood%20(MHC-S9199)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Esth%C3%A9tique%20Chimney%20Hood%20(MHC-S9199)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mhcs9199?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/mhcs9199?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/mhs432w?agent=jeremy#content",
+      "normalized": "https://movon.cc/mhs432w?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/mhs432w?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhs432w?agent=jeremy#promo",
+      "normalized": "https://movon.cc/mhs432w?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/mhs432w?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhs432w?agent=jeremy#",
+      "normalized": "https://movon.cc/mhs432w?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/mhs432w?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhs432w?agent=jeremy#",
+      "normalized": "https://movon.cc/mhs432w?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/mhs432w?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhs432w?agent=jeremy#",
+      "normalized": "https://movon.cc/mhs432w?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/mhs432w?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhs432w?agent=jeremy#",
+      "normalized": "https://movon.cc/mhs432w?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/mhs432w?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mhs432w?agent=jeremy#",
+      "normalized": "https://movon.cc/mhs432w?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/mhs432w?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Classique%20Digital%20Slim%20Hood%20(MHS-432W)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Classique%20Digital%20Slim%20Hood%20(MHS-432W)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mhs432w?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/mhs432w?agent=jeremy#",
+      "normalized": "https://movon.cc/mhs432w?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/mhs432w?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Classique%20Digital%20Slim%20Hood%20(MHS-432W)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20Milux%20Classique%20Digital%20Slim%20Hood%20(MHS-432W)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mhs432w?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/mhs432w?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/mghf255t?agent=jeremy#content",
+      "normalized": "https://movon.cc/mghf255t?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/mghf255t?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghf255t?agent=jeremy#promo",
+      "normalized": "https://movon.cc/mghf255t?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/mghf255t?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghf255t?agent=jeremy#",
+      "normalized": "https://movon.cc/mghf255t?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/mghf255t?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghf255t?agent=jeremy#",
+      "normalized": "https://movon.cc/mghf255t?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/mghf255t?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghf255t?agent=jeremy#",
+      "normalized": "https://movon.cc/mghf255t?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/mghf255t?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghf255t?agent=jeremy#",
+      "normalized": "https://movon.cc/mghf255t?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/mghf255t?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghf255t?agent=jeremy#",
+      "normalized": "https://movon.cc/mghf255t?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/mghf255t?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20Definite%20(MGH-F255T)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20Definite%20(MGH-F255T)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mghf255t?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/mghf255t?agent=jeremy#",
+      "normalized": "https://movon.cc/mghf255t?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/mghf255t?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20Definite%20(MGH-F255T)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20Definite%20(MGH-F255T)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mghf255t?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/mghf255t?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/mghf266l?agent=jeremy#content",
+      "normalized": "https://movon.cc/mghf266l?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/mghf266l?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghf266l?agent=jeremy#promo",
+      "normalized": "https://movon.cc/mghf266l?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/mghf266l?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghf266l?agent=jeremy#",
+      "normalized": "https://movon.cc/mghf266l?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/mghf266l?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghf266l?agent=jeremy#",
+      "normalized": "https://movon.cc/mghf266l?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/mghf266l?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghf266l?agent=jeremy#",
+      "normalized": "https://movon.cc/mghf266l?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/mghf266l?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghf266l?agent=jeremy#",
+      "normalized": "https://movon.cc/mghf266l?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/mghf266l?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghf266l?agent=jeremy#",
+      "normalized": "https://movon.cc/mghf266l?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/mghf266l?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20FlexiFlip%20(MGH-F266L)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20FlexiFlip%20(MGH-F266L)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mghf266l?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/mghf266l?agent=jeremy#",
+      "normalized": "https://movon.cc/mghf266l?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/mghf266l?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20FlexiFlip%20(MGH-F266L)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20FlexiFlip%20(MGH-F266L)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mghf266l?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/mghf266l?agent=jeremy",
+      "kind": "external-other"
+    },
+    {
+      "url": "https://movon.cc/mghs9022?agent=jeremy#content",
+      "normalized": "https://movon.cc/mghs9022?agent=jeremy",
+      "text": "Skip to content",
+      "source": "https://movon.cc/mghs9022?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghs9022?agent=jeremy#promo",
+      "normalized": "https://movon.cc/mghs9022?agent=jeremy",
+      "text": "Select Language",
+      "source": "https://movon.cc/mghs9022?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghs9022?agent=jeremy#",
+      "normalized": "https://movon.cc/mghs9022?agent=jeremy",
+      "text": "WhatsApp",
+      "source": "https://movon.cc/mghs9022?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghs9022?agent=jeremy#",
+      "normalized": "https://movon.cc/mghs9022?agent=jeremy",
+      "text": "Facebook",
+      "source": "https://movon.cc/mghs9022?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghs9022?agent=jeremy#",
+      "normalized": "https://movon.cc/mghs9022?agent=jeremy",
+      "text": "Telegram",
+      "source": "https://movon.cc/mghs9022?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghs9022?agent=jeremy#",
+      "normalized": "https://movon.cc/mghs9022?agent=jeremy",
+      "text": "Copy Link",
+      "source": "https://movon.cc/mghs9022?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://movon.cc/mghs9022?agent=jeremy#",
+      "normalized": "https://movon.cc/mghs9022?agent=jeremy",
+      "text": "Go Back",
+      "source": "https://movon.cc/mghs9022?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20PyroMatrix%20Octablaze%20(MGH-S9022)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20PyroMatrix%20Octablaze%20(MGH-S9022)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mghs9022?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "https://movon.cc/mghs9022?agent=jeremy#",
+      "normalized": "https://movon.cc/mghs9022?agent=jeremy",
+      "text": "Back",
+      "source": "https://movon.cc/mghs9022?agent=jeremy",
+      "kind": "internal"
+    },
+    {
+      "url": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20PyroMatrix%20Octablaze%20(MGH-S9022)",
+      "normalized": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20MILUX%20Hob%20Esth%C3%A9tique%20PyroMatrix%20Octablaze%20(MGH-S9022)",
+      "text": "Saya Berminat",
+      "source": "https://movon.cc/mghs9022?agent=jeremy",
+      "kind": "external-allowed"
+    },
+    {
+      "url": "http://wasap.my/601120992441/websitemovon",
+      "normalized": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras",
+      "source": "https://movon.cc/mghs9022?agent=jeremy",
+      "kind": "external-other"
+    }
+  ]
+}

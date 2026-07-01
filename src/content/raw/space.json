@@ -1,0 +1,268 @@
+{
+  "url": "https://movon.cc/space?agent=jeremy",
+  "slug": "space",
+  "title": "Movon Space | Peralatan Rumah Pintar di Malaysia",
+  "metaDescription": "Movon Space menawarkan peralatan rumah pintar di Malaysia yang direka untuk kemudahan harian, kecekapan tenaga dan gaya hidup moden.",
+  "heroHeading": "MOVON SnowMate 1.0HP (V Series)",
+  "heroImages": [
+    "/assets/scraped/space/movonspace-1.png",
+    "/assets/scraped/space/Movon-aircon-feature-600x723-1.png",
+    "/assets/scraped/space/MovonLaundry.png",
+    "/assets/scraped/space/Movon-Fridge-600x721-1.png",
+    "/assets/scraped/space/Movon-smart-lock-600x721-1.png",
+    "/assets/scraped/space/PhotoRoom-20251012_115359-e1760241790385-1024x495.png"
+  ],
+  "pricingPlans": [],
+  "featureBlocks": [
+    {
+      "heading": "MOVON SnowMate 1.5HP (V Series)",
+      "body": "LAUNDRY",
+      "images": [
+        "/assets/scraped/space/DuoMate-m-series-578x800-1.png"
+      ]
+    },
+    {
+      "heading": "MOVON DuoMate+ 10KG/7KG (M Series)",
+      "body": "",
+      "images": [
+        "/assets/scraped/space/Duomate-Product-841x1024.png"
+      ]
+    },
+    {
+      "heading": "MOVON DuoMate 10.6 (V Series)",
+      "body": "",
+      "images": [
+        "/assets/scraped/space/PhotoRoom-20251012_120123-e1760241864420-749x1024.png"
+      ]
+    },
+    {
+      "heading": "MOVON WashMate 9KG (M Series)",
+      "body": "FRIDGE",
+      "images": [
+        "/assets/scraped/space/chillmateplus-gallery-006-1.png"
+      ]
+    },
+    {
+      "heading": "MOVON ChillMate+ 601L (M Series)",
+      "body": "",
+      "images": [
+        "/assets/scraped/space/ChillMate_product.png"
+      ]
+    },
+    {
+      "heading": "MOVON ChillMate 508L (V Series)",
+      "body": "",
+      "images": [
+        "/assets/scraped/space/PhotoRoom-20251012_121351-1024x1024.png"
+      ]
+    },
+    {
+      "heading": "MOVON CoolMate 418L (M Series)",
+      "body": "SMART LOCK Lengkapkan keselamatan rumah anda dengan MOVON Smart Lock, kunci tanpa kunci moden yang mudah digunakan dan menjaga keselamatan keluarga.",
+      "images": [
+        "/assets/scraped/space/Movon-lockmate-pic.png"
+      ]
+    },
+    {
+      "heading": "MOVON LockMate",
+      "body": "VIOMI x MOVON Penasihat JualanMovon",
+      "images": []
+    },
+    {
+      "heading": "Sebagai ejen jualan yang berpengalaman dan terlatih, saya komited membantu anda memiliki barangan MOVON dengan cepat dan mudah melalui pelan mudah sewa beli yang fleksibel.",
+      "body": "",
+      "images": []
+    },
+    {
+      "heading": "PRODUCT ENQUIRIES",
+      "body": "",
+      "images": []
+    },
+    {
+      "heading": "60176868123",
+      "body": "",
+      "images": []
+    },
+    {
+      "heading": "(Enquiry,Quotation & Product Purchase)",
+      "body": "",
+      "images": []
+    },
+    {
+      "heading": "CHAT via WHATSAPP",
+      "body": "Jeremy Lee Boon Li Senior Star Advisor  Facebook   |   Tiktok",
+      "images": []
+    }
+  ],
+  "specs": [],
+  "additionalCharges": [],
+  "faq": [],
+  "productCards": [
+    {
+      "name": "MOVON SnowMate 1.0HP (V Series)",
+      "image": "/assets/scraped/snowmate10hp/Group-1000003991-1024x476.png",
+      "whatsappText": "Saya Berminat",
+      "whatsappHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20SnowMate%201.0HP",
+      "productInfoHref": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "productSlug": "snowmate10hp"
+    },
+    {
+      "name": "MOVON SnowMate 1.5HP (V Series)",
+      "image": "/assets/scraped/snowmate15hp/Group-1000003991-1024x476.png",
+      "whatsappText": "Saya Berminat",
+      "whatsappHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20SnowMate%201.5HP",
+      "productInfoHref": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "productSlug": "snowmate15hp"
+    },
+    {
+      "name": "MOVON DuoMate+ 10/7 KG (M Series)",
+      "image": "/assets/scraped/duomateplus/DuoMate-m-series-578x800-1.png",
+      "whatsappText": "Saya Berminat",
+      "whatsappHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20DuoMate%20Plus%2010/6KG",
+      "productInfoHref": "https://movon.cc/duomateplus?agent=jeremy",
+      "productSlug": "duomateplus"
+    },
+    {
+      "name": "Ultra-Slim Smart Washer and Dryer",
+      "image": "/assets/scraped/duomate/Duomate-Product-800x800-1-600x600-2-e1764695469382.png",
+      "whatsappText": "Saya Berminat",
+      "whatsappHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20DuoMate%2010.6KG",
+      "productInfoHref": "https://movon.cc/duomate?agent=jeremy",
+      "productSlug": "duomate"
+    },
+    {
+      "name": "WashMate 9KG (M Series)",
+      "image": "/assets/scraped/washmate/PhotoRoom-20251012_120123-e1760241864420-749x1024.png",
+      "whatsappText": "Saya Berminat",
+      "whatsappHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20WashMate%209KG",
+      "productInfoHref": "https://movon.cc/washmate?agent=jeremy",
+      "productSlug": "washmate"
+    },
+    {
+      "name": "ChillMate+ 601L (M Series)",
+      "image": "/assets/scraped/chillmateplus/chillmateplus-gallery-006-1.png",
+      "whatsappText": "Saya Berminat",
+      "whatsappHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ChillMate%20Plus%20601L",
+      "productInfoHref": "https://movon.cc/chillmateplus?agent=jeremy",
+      "productSlug": "chillmateplus"
+    },
+    {
+      "name": "ChillMate 508L (V Series)",
+      "image": "/assets/scraped/chillmate/ChillMate_product.png",
+      "whatsappText": "Saya Berminat",
+      "whatsappHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ChillMate%20508L",
+      "productInfoHref": "https://movon.cc/chillmate?agent=jeremy",
+      "productSlug": "chillmate"
+    },
+    {
+      "name": "CoolMate 418L (M Series)",
+      "image": "/assets/scraped/coolmate/cool-mate-updated-800x800-1.png",
+      "whatsappText": "Saya Berminat",
+      "whatsappHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20CoolMate%20418L",
+      "productInfoHref": "https://movon.cc/coolmate?agent=jeremy",
+      "productSlug": "coolmate"
+    },
+    {
+      "name": "MOVON LockMate",
+      "image": "/assets/scraped/lockmate/Movon-icon-001.png",
+      "whatsappText": "Saya Berminat",
+      "whatsappHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20LockMate",
+      "productInfoHref": "https://movon.cc/lockmate?agent=jeremy",
+      "productSlug": "lockmate"
+    }
+  ],
+  "ctaLinks": [
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20SnowMate%201.0HP",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://movon.cc/snowmate10hp?agent=jeremy",
+      "text": "Produk Info"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20SnowMate%201.5HP",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://movon.cc/snowmate15hp?agent=jeremy",
+      "text": "Produk Info"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20DuoMate%20Plus%2010/6KG",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://movon.cc/duomateplus?agent=jeremy",
+      "text": "Produk Info"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20DuoMate%2010.6KG",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://movon.cc/duomate?agent=jeremy",
+      "text": "Produk Info"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20WashMate%209KG",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://movon.cc/washmate?agent=jeremy",
+      "text": "Produk Info"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ChillMate%20Plus%20601L",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://movon.cc/chillmateplus?agent=jeremy",
+      "text": "Produk Info"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20ChillMate%20508L",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://movon.cc/chillmate?agent=jeremy",
+      "text": "Produk Info"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20CoolMate%20418L",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://movon.cc/coolmate?agent=jeremy",
+      "text": "Produk Info"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20LockMate",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://movon.cc/lockmate?agent=jeremy",
+      "text": "Produk Info"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Produk%20Movon%20Baby",
+      "text": "Jeremy (online)"
+    },
+    {
+      "href": "https://www.facebook.com/share/17nsZsfEGb/",
+      "text": "Facebook"
+    },
+    {
+      "href": "https://www.tiktok.com/@changsinletrikmalaysia?_r=1&_t=ZS-93bzakA72rE",
+      "text": "Tiktok"
+    },
+    {
+      "href": "https://sales.movon.com.my/Estore/MOVON-SPACE/S25754-BF7FF4?agent=jeremy",
+      "text": ""
+    },
+    {
+      "href": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras"
+    }
+  ]
+}
