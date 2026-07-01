@@ -1,0 +1,58 @@
+{
+  "url": "https://movon.cc/travelkit?agent=jeremy",
+  "slug": "travelkit",
+  "title": "Movon Baby | Baby Care TravelKit",
+  "metaDescription": "Jom MOVON! Dapatkan barangan pilihan produk berkualiti secara langganan bulanan terendah dan berbaloi. Saya ejen MOVON yang sah sedia bantu anda sekarang!",
+  "heroHeading": "MOVON 3 in 1 Travel Kit",
+  "heroImages": [
+    "/assets/scraped/travelkit/MovonBaby-Banner-2048x791-1.png",
+    "/assets/scraped/travelkit/PhotoRoom-20251012_142139_1-e1760253122658-995x1024.png"
+  ],
+  "pricingPlans": [
+    {
+      "name": "Outright",
+      "price": "RM45/Box",
+      "bullets": [],
+      "ctaText": "Saya Berminat",
+      "ctaHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20Travelkit%203in1"
+    }
+  ],
+  "featureBlocks": [
+    {
+      "heading": "MOVON Baby Care",
+      "body": "Terokai MOVON Baby Care, tambahan terbaharu dalam keluarga MOVON. Kami mencurahkan komitmen dan minat terhadap kualiti serta keselamatan ke dalam rangkaian keperluan penjagaan bayi yang pasti digemari oleh anda dan si kecil, dengan keselesaan dan kebahagiaan mereka sebagai keutamaan utama kami.",
+      "images": []
+    },
+    {
+      "heading": "Pencuci Bayi Dari Kepala ke Kaki",
+      "body": "Temui sentuhan lembut MOVON Head to Toe Baby Wash, yang dirumus khas untuk membersihkan dan melindungi kulit halus bayi anda. Formulanya bukan sahaja membersihkan, malah menenangkan, melembapkan, meredakan, membantu pemulihan kulit serta mengurangkan iritasi, memastikan setiap mandian meninggalkan kulit bayi anda lembap dan terjaga dengan sempurna.",
+      "images": []
+    },
+    {
+      "heading": "Losyen Penyejuk Bayi",
+      "body": "Pastikan kulit bayi anda sentiasa tenang dan lembap dengan MOVON Baby Cooling Lotion. Formulanya yang lembut dan ringan, dengan sentuhan kesegaran, memberikan pengalaman yang menenangkan untuk kulit halus si kecil anda",
+      "images": []
+    },
+    {
+      "heading": "Gel Pencuci Botol Bayi",
+      "body": "Lindungi kesihatan bayi anda dengan MOVON Baby Bottle Cleanser Gel. Formulanya yang selamat dan berkesan memastikan pembersihan menyeluruh aksesori bayi, sambil kekal lembut pada kulit. Percayakan MOVON untuk solusi pembersihan yang bersih dan penuh penjagaan.",
+      "images": [
+        "/assets/scraped/travelkit/67b2b436756cdae4467846e6_Frame-3886-2-p-1600.png"
+      ]
+    }
+  ],
+  "specs": [],
+  "additionalCharges": [],
+  "faq": [],
+  "productCards": [],
+  "ctaLinks": [
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Movon%20Travelkit%203in1",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "url": "https://movon.cc/strollmate?agent=jeremy",
+  "slug": "strollmate",
+  "title": "Movon Baby | StrollMate",
+  "metaDescription": "Jom MOVON! Dapatkan barangan pilihan produk berkualiti secara langganan bulanan terendah dan berbaloi. Saya ejen MOVON yang sah sedia bantu anda sekarang!",
+  "heroHeading": "StrollMate",
+  "heroImages": [
+    "/assets/scraped/strollmate/MovonBaby-Banner-2048x791-1.png",
+    "/assets/scraped/strollmate/MOVON9401-1-598x800-2.png"
+  ],
+  "pricingPlans": [
+    {
+      "name": "Outright",
+      "price": "RM2300/UNIT",
+      "bullets": [
+        "Penghantaran percuma",
+        "Waranti produk 3 tahun."
+      ],
+      "ctaText": "Saya Berminat",
+      "ctaHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20Outright%20"
+    },
+    {
+      "name": "Rental (60Months)",
+      "price": "RM55/BULANAN",
+      "bullets": [
+        "Penghantaran percuma",
+        "Yuran pemprosesan sewaan RM0",
+        "Kontrak komitmen selama 60 bulan",
+        "Waranti produk 5 tahun"
+      ],
+      "ctaText": "Saya Berminat",
+      "ctaHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20rental%2060%20bulan"
+    },
+    {
+      "name": "Rental (48Months)",
+      "price": "RM65/BULANAN",
+      "bullets": [
+        "Penghantaran percuma",
+        "Yuran pemprosesan sewaan RM0",
+        "Kontrak komitmen selama 48 bulan",
+        "Waranti produk 4 tahun"
+      ],
+      "ctaText": "Saya Berminat",
+      "ctaHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20rental%2060%48bulan"
+    }
+  ],
+  "featureBlocks": [
+    {
+      "heading": "Stroller bayi dengan tempat duduk boleh diterbalikkan, tersedia dalam 2 pilihan warna",
+      "body": "",
+      "images": [
+        "/assets/scraped/strollmate/Picture1-600x708-1.jpg",
+        "/assets/scraped/strollmate/Picture2-600x708-1.jpg"
+      ]
+    },
+    {
+      "heading": "Stroller Bayi Tempat Duduk Boleh Diterbalikkan StrollMate di Malaysia",
+      "body": "Memperkenalkan StrollMate, stroller bayi dengan tempat duduk boleh diterbalikkan yang terbaik di Malaysia. Direka untuk keselesaan dan kemudahan maksimum, StrollMate juga merupakan stroller pandangan tinggi, membolehkan bayi menikmati pemandangan sekeliling dengan lebih jelas. Ciri ini turut memudahkan ibu bapa berinteraksi dengan anak mereka semasa bersiar.",
+      "images": []
+    },
+    {
+      "heading": "Stroller Pandangan Tinggi",
+      "body": "Stroller StrollMate dengan tempat duduk boleh diterbalikkan menawarkan fleksibiliti untuk bertukar antara dua posisi baring dua hala, membolehkan si kecil anda menghadap sama ada ke arah anda atau pemandangan sekeliling. Dengan empat posisi kecondongan boleh laras, daripada sudut duduk selesa 98° hingga posisi baring 175°, StrollMate menyesuaikan diri dengan pelbagai situasi dan keperluan. Stroller bayi StrollMate dengan tempat duduk boleh diterbalikkan ini turut dilengkapi dengan sistem penyerap hentakan berteknologi tinggi, memastikan perjalanan yang lancar dan selamat di pelbagai jenis permukaan. MOVON StrollMate juga telah menjalani ujian Whole Body Vibration (WBV) melalui kerjasama kami dengan UTAR, bagi memastikan tahap keselamatan tertinggi untuk si kecil anda. Rekaan penyandar belakang berbentuk kulit telur (eggshell-shaped) memberikan sokongan optimum serta melindungi tulang belakang bayi yang masih lembut dalam setiap perjalanan. Tidak kira keadaan cuaca, StrollMate sentiasa melindungi anak anda. Kanopi kalis air yang boleh dikembangkan melindungi si kecil daripada cuaca panas terik pada hari cerah atau hujan yang tidak dijangka, memastikan mereka sentiasa selesa dan selamat sepanjang bersiar.",
+      "images": [
+        "/assets/scraped/strollmate/img-pdp-strollmate-4-819x1024.png",
+        "/assets/scraped/strollmate/67b2b436756cdae4467846e6_Frame-3886-2-p-1600.png"
+      ]
+    }
+  ],
+  "specs": [],
+  "additionalCharges": [],
+  "faq": [],
+  "productCards": [],
+  "ctaLinks": [
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20Outright%20",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20rental%2060%20bulan",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20StrollMate%20rental%2060%48bulan",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras"
+    }
+  ]
+}

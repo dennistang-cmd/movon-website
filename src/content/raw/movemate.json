@@ -1,0 +1,145 @@
+{
+  "url": "https://movon.cc/movemate?agent=jeremy",
+  "slug": "movemate",
+  "title": "Movon Baby | MoveMate",
+  "metaDescription": "Jom MOVON! Dapatkan barangan pilihan produk berkualiti secara langganan bulanan terendah dan berbaloi. Saya ejen MOVON yang sah sedia bantu anda sekarang!",
+  "heroHeading": "MoveMate",
+  "heroImages": [
+    "/assets/scraped/movemate/MovonBaby-Banner-2048x791-1.png",
+    "/assets/scraped/movemate/MoveMate_product.png"
+  ],
+  "pricingPlans": [
+    {
+      "name": "Outright",
+      "price": "RM2000/UNIT",
+      "bullets": [
+        "Penghantaran percuma",
+        "Waranti produk 3 tahun."
+      ],
+      "ctaText": "Saya Berminat",
+      "ctaHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Outright%20"
+    },
+    {
+      "name": "Rental (60Months)",
+      "price": "RM60/BULANAN",
+      "bullets": [
+        "Penghantaran percuma",
+        "Yuran pemprosesan sewaan RM0",
+        "Kontrak komitmen selama 60 bulan",
+        "Waranti produk 5 tahun"
+      ],
+      "ctaText": "Saya Berminat",
+      "ctaHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2060%20Bulan"
+    },
+    {
+      "name": "Rental (48Months)",
+      "price": "RM70/BULANAN",
+      "bullets": [
+        "Penghantaran percuma",
+        "Yuran pemprosesan sewaan RM0",
+        "Kontrak komitmen selama 48 bulan",
+        "Waranti produk 4 tahun"
+      ],
+      "ctaText": "Saya Berminat",
+      "ctaHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2048%20Bulan"
+    },
+    {
+      "name": "Rental (36Months)",
+      "price": "RM80/BULANAN",
+      "bullets": [
+        "Penghantaran percuma",
+        "Yuran pemprosesan sewaan RM0",
+        "Kontrak komitmen selama 36 bulan",
+        "Waranti produk 3 tahun"
+      ],
+      "ctaText": "Saya Berminat",
+      "ctaHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2036%20Bulan"
+    }
+  ],
+  "featureBlocks": [
+    {
+      "heading": "Keselamatan",
+      "body": "",
+      "images": []
+    },
+    {
+      "heading": "Kebolehcapaian",
+      "body": "",
+      "images": []
+    },
+    {
+      "heading": "Keselesaan",
+      "body": "",
+      "images": []
+    },
+    {
+      "heading": "Peringkat Kerusi Keselamatan Kereta",
+      "body": "",
+      "images": [
+        "/assets/scraped/movemate/67b2b436756cdae4467846e6_Frame-3886-2-p-1600.png"
+      ]
+    }
+  ],
+  "specs": [],
+  "additionalCharges": [],
+  "faq": [],
+  "productCards": [],
+  "ctaLinks": [
+    {
+      "href": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery001.png",
+      "text": ""
+    },
+    {
+      "href": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery005a.png",
+      "text": ""
+    },
+    {
+      "href": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery002.png",
+      "text": ""
+    },
+    {
+      "href": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery006a.png",
+      "text": ""
+    },
+    {
+      "href": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery004a.png",
+      "text": ""
+    },
+    {
+      "href": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery003.png",
+      "text": ""
+    },
+    {
+      "href": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery008a.png",
+      "text": ""
+    },
+    {
+      "href": "https://movon.cc/wp-content/uploads/2025/11/washmate-gallery007.png",
+      "text": ""
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Outright%20",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2060%20Bulan",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2048%20Bulan",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Baby%20Seat%20MoveMate%20Rental%2036%20Bulan",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras"
+    }
+  ]
+}

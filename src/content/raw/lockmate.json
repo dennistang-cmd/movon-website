@@ -1,0 +1,180 @@
+{
+  "url": "https://movon.cc/lockmate?agent=jeremy",
+  "slug": "lockmate",
+  "title": "Movon Space | LockMate",
+  "metaDescription": "Jom MOVON! Dapatkan barangan pilihan produk berkualiti secara langganan bulanan terendah dan berbaloi. Saya ejen MOVON yang sah sedia bantu anda sekarang!",
+  "heroHeading": "MOVON LockMate",
+  "heroImages": [
+    "/assets/scraped/lockmate/movonspace-1.png"
+  ],
+  "pricingPlans": [
+    {
+      "name": "Outright (Bare Unit)",
+      "price": "RM1200/UNIT",
+      "bullets": [
+        "Waranti produk, pemasangan dan kad RFID TIDAK termasuk.",
+        "Penghantaran percuma di Semenanjung Malaysia.",
+        "Penghantaran ke Malaysia Timur: RM60/unit.",
+        "Kad RFID tersedia pada harga RM50/kad."
+      ],
+      "ctaText": "Saya Berminat",
+      "ctaHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20bare%20unit%20LockMate"
+    },
+    {
+      "name": "Outright",
+      "price": "RM1600/Unit",
+      "bullets": [
+        "Waranti produk 2 tahun",
+        "Pemasangan percuma",
+        "3 kad RFID disertakan",
+        "Kad RFID tambahan tersedia pada harga RM50/kad"
+      ],
+      "ctaText": "Saya Berminat",
+      "ctaHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20LockMate"
+    },
+    {
+      "name": "Rental (36Months)",
+      "price": "RM69/BULANAN",
+      "bullets": [
+        "Waranti produk 3 tahun",
+        "Pemasangan percuma",
+        "3 kad RFID disertakan",
+        "Kad RFID tambahan tersedia pada harga RM50/kad"
+      ],
+      "ctaText": "Saya Berminat",
+      "ctaHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20LockMate"
+    }
+  ],
+  "featureBlocks": [
+    {
+      "heading": "Smart Lock di Malaysia dengan Pelan Sewaan",
+      "body": "MOVON LockMate ialah solusi smart lock yang dipercayai oleh pemilik rumah moden di Malaysia. Direka untuk meningkatkan keselamatan rumah dan memudahkan kehidupan seharian, LockMate menawarkan 6 kaedah buka kunci — termasuk cap jari, kod PIN, kad RFID, aplikasi mudah alih, kunci mekanikal dan eKey — membolehkan akses tanpa kunci yang selamat dengan kawalan sepenuhnya.Ia dilengkapi dengan pengurusan berasaskan awan, notifikasi segera untuk percubaan gagal, pengesahan dua faktor, serta perlindungan PIN anti-intai bagi mengelakkan pencerobohan visual dan kesan cap jari. Sama ada anda berada di rumah atau di luar, LockMate memastikan pintu anda sentiasa selamat dan mudah diakses.Jika anda mencari smart lock di Malaysia yang menggabungkan inovasi, keselamatan dan gaya, LockMate ialah pilihan yang lebih bijak untuk melindungi rumah anda. Dibina khas untuk gaya hidup moden rakyat Malaysia, LockMate menjadikan keselamatan rumah lebih mudah dan efisien — kini tersedia dengan pelan sewaan yang mampu milik mengikut keperluan anda. Kod PIN Cap Jari eKey Kad RFID Kunci Mekanikal Aplikasi Urus, kunci dan buka kunci smart lock anda dengan mudah dari jarak jauh melalui aplikasi, lengkap dengan notifikasi masa nyata, penyimpanan data awan, serta kawalan penuh akses pengguna pada bila-bila masa dan di mana-mana sahaja.",
+      "images": [
+        "/assets/scraped/lockmate/Movon-icon-001.png",
+        "/assets/scraped/lockmate/Movon-icon-002.png",
+        "/assets/scraped/lockmate/Movon-icon-003.png",
+        "/assets/scraped/lockmate/Movon-icon-004.png",
+        "/assets/scraped/lockmate/Movon-icon-005.png",
+        "/assets/scraped/lockmate/Movon-icon-006.png",
+        "/assets/scraped/lockmate/2762248715-1-1024x351.png"
+      ]
+    },
+    {
+      "heading": "Pengurusan Cloud",
+      "body": "",
+      "images": [
+        "/assets/scraped/lockmate/2772477131-1.png"
+      ]
+    },
+    {
+      "heading": "Pengesahan Dua Faktor (2FA)",
+      "body": "Lapisan keselamatan tambahan yang memerlukan sebarang dua kaedah pengesahan — seperti cap jari, PIN, kad RFID atau aplikasi — membolehkan pengguna memilih dan menggabungkan kaedah mengikut keutamaan mereka.",
+      "images": [
+        "/assets/scraped/lockmate/2161854795-1.png"
+      ]
+    },
+    {
+      "heading": "Amaran & Penggera Segera",
+      "body": "Terima makluman serta-merta bagi sebarang percubaan akses yang gagal atau kemasukan tanpa kebenaran, memastikan rumah anda sentiasa dilindungi sepanjang masa.",
+      "images": [
+        "/assets/scraped/lockmate/Movon-feature-pin.png"
+      ]
+    },
+    {
+      "heading": "Perlindungan PIN Anti-Intai",
+      "body": "Masukkan nombor rawak sebelum atau selepas PIN sebenar anda bagi melindunginya daripada pandangan orang lain serta kesan cap jari pada papan kekunci.",
+      "images": [
+        "/assets/scraped/lockmate/Movon-privacy-lock-003.png"
+      ]
+    },
+    {
+      "heading": "Kunci Privasi",
+      "body": "Mengunci pintu dari dalam dengan menyahaktifkan semua kaedah akses — walaupun dengan kelayakan yang diluluskan — bagi perlindungan menyeluruh dan ketenangan fikiran.",
+      "images": [
+        "/assets/scraped/lockmate/3055257816-1.png"
+      ]
+    },
+    {
+      "heading": "Mod Laluan (Passage Mode)",
+      "body": "Mengekalkan pintu dalam keadaan tidak berkunci bagi memudahkan rutin harian, majlis atau aktiviti keluarga, dan boleh diaktifkan atau dinyahaktifkan pada bila-bila masa melalui aplikasi, dengan pilihan untuk mengembalikan keselamatan penuh apabila diperlukan.",
+      "images": [
+        "/assets/scraped/lockmate/Movon-privacy-lock-003.png"
+      ]
+    },
+    {
+      "heading": "Kunci Privasi",
+      "body": "Mengunci pintu dari dalam dengan menyahaktifkan semua kaedah akses — walaupun dengan kelayakan yang diluluskan — bagi perlindungan menyeluruh dan ketenangan fikiran.",
+      "images": [
+        "/assets/scraped/lockmate/Movon-feature-passcode.png"
+      ]
+    },
+    {
+      "heading": "Kod PIN Sementara",
+      "body": "Kongsi akses dengan selamat dari jarak jauh dengan menjana dan menghantar kod PIN yang boleh disesuaikan melalui aplikasi TTLock, dengan pilihan tempoh penggunaan yang fleksibel seperti sekali guna, berjadual, berulang atau kekal.",
+      "images": [
+        "/assets/scraped/lockmate/movon-lockmate-doorthickness-001.png"
+      ]
+    },
+    {
+      "heading": "Sesuai untuk Pintu Kayu & Pintu Aluminium",
+      "body": "",
+      "images": [
+        "/assets/scraped/lockmate/Movon-type-c.png"
+      ]
+    },
+    {
+      "heading": "USB Type-C untuk Bekalan Kuasa Kecemasan",
+      "body": "Sambungkan kepada bekalan kuasa luaran sekiranya berlaku kecemasan.",
+      "images": [
+        "/assets/scraped/lockmate/67b2b436756cdae4467846e6_Frame-3886-2-p-1600.png"
+      ]
+    }
+  ],
+  "specs": [],
+  "additionalCharges": [],
+  "faq": [
+    {
+      "question": "Sijil & Pengesahan",
+      "answer": "Adakah produk MOVON disahkan oleh SIRIM? Ya, produk MOVON diperakui SIRIM."
+    },
+    {
+      "question": "Pemasangan & Kawasan Liputan",
+      "answer": "Adakah pemasangan tersedia di seluruh Malaysia? Ya, kami meliputi Malaysia Barat. Di Malaysia Timur, pemasangan tidak tersedia pada masa ini di kawasan berikut: Sarawak: Kabong, Pusa, Roban, Seratok, Debak, Spaoh, Betong, Engkilili, Lubok Antu, Daro, Maty, Dalat, Balingian, Mukah, Tatau, Bekenu, Niah, Long Lama, Nanga Medamit, Tanjung Manis, Belaga, Marudi, Kapit, Song, Sebauh Sabah & Labuan: Beaufort, Lahad Datu, Membakut, Menumbok, Nabawan, Semporna, Sipitang, Sundar, Tenom, Tambunan, Sandakan, Tawau, Labuan"
+    },
+    {
+      "question": "Caj Tambahan",
+      "answer": "Adakah terdapat caj tangga? Ya. Untuk bangunan tinggi tanpa lif, bayaran tangga sebanyak RM50 setiap tingkat (bermula dari Aras 2) akan dikenakan oleh rakan kongsi logistik."
+    },
+    {
+      "question": "Waranti & Tuntutan",
+      "answer": "Berapa kali saya boleh menuntut jaminan motor? Waranti motor membenarkan tuntutan sekali sahaja dalam tempoh jaminan. Apakah jaminan yang diberikan kepada pembeli langsung? Pembelian langsung disertakan dengan waranti 2 tahun."
+    },
+    {
+      "question": "Pembatalan Kontrak",
+      "answer": "Adakah terdapat bayaran penamatan untuk pembatalan sewa awal? Ya. Jika anda membatalkan kontrak dalam tempoh 5 tahun, bayaran adalah baki penyewaan bulan. Contoh: Penamatan pada bulan ke-48 bermakna anda perlu membayar yuran untuk baki 12 bulan."
+    }
+  ],
+  "productCards": [],
+  "ctaLinks": [
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20bare%20unit%20LockMate",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20LockMate",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20outright%20LockMate",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20rental%20LockMate",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras"
+    }
+  ]
+}

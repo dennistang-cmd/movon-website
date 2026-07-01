@@ -1,0 +1,95 @@
+{
+  "url": "https://movon.cc/foldmate?agent=jeremy",
+  "slug": "foldmate",
+  "title": "Movon Baby | FoldMate",
+  "metaDescription": "Jom MOVON! Dapatkan barangan pilihan produk berkualiti secara langganan bulanan terendah dan berbaloi. Saya ejen MOVON yang sah sedia bantu anda sekarang!",
+  "heroHeading": "FoldMate",
+  "heroImages": [
+    "/assets/scraped/foldmate/MovonBaby-Banner-2048x791-1.png",
+    "/assets/scraped/foldmate/fold-mate-silver-001a-533x800-1.png"
+  ],
+  "pricingPlans": [
+    {
+      "name": "Outright",
+      "price": "RM2000/UNIT",
+      "bullets": [
+        "Penghantaran percuma",
+        "Waranti produk 3 tahun."
+      ],
+      "ctaText": "Saya Berminat",
+      "ctaHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20Outright%20"
+    },
+    {
+      "name": "Rental (60Months)",
+      "price": "RM40/BULANAN",
+      "bullets": [
+        "Penghantaran percuma",
+        "Yuran pemprosesan sewaan RM0",
+        "Kontrak komitmen selama 60 bulan",
+        "Waranti produk 5 tahun"
+      ],
+      "ctaText": "Saya Berminat",
+      "ctaHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20rental%2060%20bulan"
+    },
+    {
+      "name": "Rental (48Months)",
+      "price": "RM45/BULANAN",
+      "bullets": [
+        "Penghantaran percuma",
+        "Yuran pemprosesan sewaan RM0",
+        "Kontrak komitmen selama 48 bulan",
+        "Waranti produk 4 tahun"
+      ],
+      "ctaText": "Saya Berminat",
+      "ctaHref": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20rental%2060%48bulan"
+    }
+  ],
+  "featureBlocks": [
+    {
+      "heading": "Stroller bayi boleh lipat automatik didatangkan dalam warna Kelabu dengan rangka Perak",
+      "body": "",
+      "images": [
+        "/assets/scraped/foldmate/foldmate-silver-feature-02-600x733-1.png",
+        "/assets/scraped/foldmate/foldmate-silver-feature-01-600x733-1.png"
+      ]
+    },
+    {
+      "heading": "FoldMate Stroller Bayi Auto-Lipat di Malaysia",
+      "body": "Memperkenalkan MOVON FoldMate, stroller bayi auto-lipat terbaik di Malaysia yang direka untuk kemudahan dan keselesaan. Dengan hanya satu tekan butang, FoldMate boleh dilipat dengan mudah menjadi stroller bayi yang senang dibawa, sesuai untuk ibu bapa yang sentiasa bergerak. Apabila tiba masa untuk digunakan semula, stroller bayi boleh lipat ini boleh berdiri dalam beberapa saat. Sebagai stroller bayi auto-lipat, FoldMate mudah dibawa naik turun tangga dan senang disimpan apabila tidak digunakan. Kanopi boleh laras yang boleh dipanjangkan menawarkan pelbagai posisi untuk melindungi bayi anda daripada cuaca berbeza, sama ada panas, berangin atau hujan. Dilengkapi dengan penyandar belakang dan penyandar kaki boleh laras, FoldMate memastikan keselesaan bayi anda dengan pilihan kecondongan dari 95° hingga 175°, sesuai untuk posisi duduk atau baring. Selain itu, bakul bassinet yang lebih panjang dan lebar menyediakan ruang yang mencukupi untuk memastikan bayi anda sentiasa selesa di dalam stroller bayi boleh lipat ini. TravelMate juga merupakan stroller bayi nipis pertama yang dilengkapi dengan kusyen tempat duduk yang dilitupi sepenuhnya, memastikan ia sentiasa bersih dan bebas habuk dalam setiap aktiviti luar. Tidak perlu risau jika hujan turun atau cuaca terlalu panas semasa bersiar, kerana TravelMate turut mempunyai kanopi kalis air yang boleh dikembangkan untuk memastikan si kecil anda sentiasa kering dan selesa, sama ada hujan atau panas.",
+      "images": []
+    },
+    {
+      "heading": "Perincian Berkualiti",
+      "body": "",
+      "images": [
+        "/assets/scraped/foldmate/67b2b436756cdae4467846e6_Frame-3886-2-p-1600.png"
+      ]
+    }
+  ],
+  "specs": [],
+  "additionalCharges": [],
+  "faq": [],
+  "productCards": [],
+  "ctaLinks": [
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20Outright%20",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20rental%2060%20bulan",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "https://wa.me/60176868123?text=Hai%20saya%20berminat%20Stroller%20FoldMate%20rental%2060%48bulan",
+      "text": "Saya Berminat"
+    },
+    {
+      "href": "http://wasap.my/601120992441/websitemovon",
+      "text": "Fultras"
+    }
+  ]
+}
