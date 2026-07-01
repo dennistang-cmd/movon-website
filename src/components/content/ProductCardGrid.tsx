@@ -5,8 +5,8 @@ export function ProductCardGrid({ cards }: { cards: ProductCard[] }) {
   return (
     <section id="produk" className="bg-white px-6 py-12">
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {cards.map((card) => (
-          <div key={card.productSlug || card.name} className="flex flex-col rounded-2xl border border-gray-200 p-4 shadow-sm">
+        {cards.map((card, i) => (
+          <div key={`${card.productSlug || card.name}-${i}`} className="flex flex-col rounded-2xl border border-gray-200 p-4 shadow-sm">
             {card.image && (
               <img src={card.image} alt={card.name} className="aspect-square w-full rounded-xl object-cover" />
             )}
